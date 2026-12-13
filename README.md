@@ -5,8 +5,8 @@ Your open-source job board for tech roles — internships, new grad, and experie
 **Website (sort & filter):** https://eshwarcvs.github.io/job-hunt-engine/
 
 <p>
-  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=last%20updated&message=2026-12-12&color=0A66C2" alt="Last updated" /></a>
-  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=jobs%20this%20month&message=5447&color=2ea44f" alt="Job count" /></a>
+  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=last%20updated&message=2026-12-13&color=0A66C2" alt="Last updated" /></a>
+  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=jobs%20this%20month&message=5401&color=2ea44f" alt="Job count" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/static/v1?label=license&message=MIT&color=informational" alt="License" /></a>
   <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=website&message=GitHub%20Pages&color=222" alt="Website" /></a>
   <img src="https://img.shields.io/static/v1?label=sources&message=Simplify%20%C2%B7%20jobright%20%C2%B7%20LinkedIn%20%C2%B7%20Community&color=6f42c1" alt="Sources" />
@@ -41,95 +41,95 @@ This project stays useful when the community helps. We especially need:
 
 ## December 2026 Jobs
 
-> **5447** active listings · newest first · previous month: _no prior archive yet_ ·
+> **5401** active listings · newest first · previous month: _no prior archive yet_ ·
 > full list with **sort & filter**: [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/)
 
 <details open>
-<summary><strong>Job listings</strong> (click to collapse / expand) — preview of 80 / 5447</summary>
+<summary><strong>Job listings</strong> (click to collapse / expand) — preview of 80 / 5401</summary>
 
 | Date | Role | Company | Location / Type | Category | Source | Info |
 |------|------|---------|-----------------|----------|--------|------|
-| Dec 11 | [Silicon Photonics Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) | Ralliant | Beaverton, OR | Internship | SimplifyJobs | - |
-| Dec 11 | [Quantum Sensing Engineer Intern - Summer 2027](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316) | Ralliant | Beaverton, OR, Boulder, CO | Internship | SimplifyJobs | Master's, PhD |
-| Dec 11 | [Risk Intern](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004) | Galaxy | NYC | Internship | SimplifyJobs | - |
-| Dec 11 | [ADAS Product Benchmarking & Analytics Intern](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | Lucid Motors | Newark, CA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Software Engineer Intern - Enterprise AI](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | Planet Labs | SF | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Statistical Programmer Intern - Year in industry placement](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistical-Programmer-Internship---Year-in-industry-placement---start-mid-2027_31168429) | Abbott | Witney, UK | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Statistician Intern](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistician-Internship---Year-in-industry-placement---start-mid-2027_31169596) | Abbott | Witney, UK | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Software Engineer Co-op](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) | Hologic | Marlborough, MA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Data Management Science Intern](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) | BioMarin | Remote in USA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [ASIC Engineer Intern](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) | Amazon | Austin, TX, Redmond, WA, Sunnyvale, CA +1 more | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20003) | Synopsys | Sunnyvale, CA | Internship | SimplifyJobs | Master's, PhD |
-| Dec 11 | [Machine Learning Engineer Project Intern - Global Monetization Product and Technology](https://lifeattiktok.com/search/7716921021072296245) | TikTok | San Jose, CA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Machine Learning Engineer Intern - TikTok Privacy and Security](https://lifeattiktok.com/search/7717552744619428101) | TikTok | San Jose, CA | Internship | SimplifyJobs | Master's |
-| Dec 11 | [Machine Learning Engineer Intern](https://lifeattiktok.com/search/7717553051272661253) | TikTok | San Jose, CA | Internship | SimplifyJobs | PhD |
-| Dec 11 | [Tech Intern](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) | BNSF Railway | Remote in USA, Fort Worth, TX | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Applications Engineer Intern - AI](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors) | Atlas Copco Group | Houston, TX | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Business Intelligence Intern](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors) | Atlas Copco Group | Rock Hill, SC | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Software Engineering Apprentice](https://www.jobs.atlascopcogroup.com/job/Eastbourne-Software-Engineering-Apprentice-(PC-Eastbourne)-Othe/1464179533/?ats=successfactors) | Atlas Copco Group | Eastbourne, UK | Software Engineering | SimplifyJobs | - |
-| Dec 11 | [Hardware Intern](https://komatsu.jobs/job/Warrendale-Hardware-Intern-PA-15086/1456395800/?ats=successfactors) | Komatsu | Warrendale, PA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Data Science Intern](https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors) | Komatsu | Warrendale, PA | Internship | SimplifyJobs | Master's, PhD |
-| Dec 11 | [Robotics Intern](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) | Komatsu | Warrendale, PA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [AIM Hedging Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors) | Allianz | Minneapolis, MN | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Performance Analyst Intern](https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors) | Allianz | Richmond, VA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Graduate Data Science Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors) | Allianz | Minneapolis, MN | Internship | SimplifyJobs | Master's, PhD |
-| Dec 11 | [Digital Platforms Intern](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) | Allianz | Richmond, VA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [AIM Investment Systems Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors) | Allianz | Minneapolis, MN | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Data Science Intern](https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors) | Allianz | Richmond, VA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Electrical Design and Embedded Software Engineer Intern](https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors) | Dana | Boucherville, QC, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Electrical Design and Embedded Software Intern](https://jobs.dana.com/job/Boucherville-Stagiaire-Design-%C3%89lectrique-et-Logiciel-embarqu%C3%A9-Qu%C3%A9b-Canada/1444676300/?ats=successfactors) | Dana | Boucherville, QC, Canada | Internship | SimplifyJobs | - |
-| Dec 11 | [GIS Intern](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors) | Mott MacDonald | Charleston, WV | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [SES Support Operations Analyst Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Rugby-UK-ZUK107/SES-Support-Operations-Analyst----Intern-Placement-12-Months---Summer-27_R70829) | Motorola Solutions | Rugby, UK | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Audio Machine Learning Research Intern - Summer 2027](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) | Bose | Framingham, MA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Geoscience Intern - AI - Machine Learning](https://jobs.halliburton.com/job/Abingdon-Geoscience-Internship-(AI,-Machine-Learning-)-OXF-OX14-4RW/1457910200/?ats=successfactors) | Halliburton | Abingdon, UK | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870) | Northrop Grumman | Chantilly, VA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Supply Chain & Logistics Industrial Placement Intern](https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Weybridge-St-Georges-Avenue/Supply-Chain---Logistics-Industrial-Placement_547606) | Haleon | Weybridge, UK | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Photonic Integrated Circuits Test Co-op](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065) | Nokia | Sunnyvale, CA | Internship | SimplifyJobs | Master's, PhD |
-| Dec 11 | [Engineering Intern](https://boards.greenhouse.io/geniussports/jobs/7988854003) | Genius Sports | NYC | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Embedded Systems Engineer Intern - Wireless Product](https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor) | Passive Logic | Holladay, UT | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Fullstack Developer Intern](https://alayacare.com/open-positions?gh_jid=8982651002) | Alayacare | Montreal, QC, Canada | Internship | SimplifyJobs | - |
-| Dec 11 | [Scientific Reasoning & Agents Intern](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027) | Genentech | South SF | Internship | SimplifyJobs | PhD |
-| Dec 11 | [Commercial Product Development Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) | Elevance Health | Atlanta, GA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Engineer Intern - ML Infrastructure](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) | Huawei | Waterloo, ON, Canada | Internship | SimplifyJobs | - |
-| Dec 11 | [Engineer Intern - Inference Runtime](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) | Huawei | Waterloo, ON, Canada | Internship | SimplifyJobs | - |
-| Dec 11 | [Engineer Intern - GPU Performance](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) | Huawei | Waterloo, ON, Canada | Internship | SimplifyJobs | - |
-| Dec 11 | [Engineer Intern - AI Evaluation](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) | Huawei | Waterloo, ON, Canada | Internship | SimplifyJobs | - |
-| Dec 11 | [Software Development Engineer Intern](https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) | Amazon | Edinburgh, UK | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Software Development Engineer Apprentice](https://amazon.jobs/en/jobs/10626784/software-development-engineer-apprentice-42-month-fixed-term-contract) | Amazon | Cambridge, UK | Software Engineering | SimplifyJobs | - |
-| Dec 11 | [Electrical Engineer Intern](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2285) | Torch Technologies | Huntsville, AL | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Electrical Engineer Intern](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2286) | Torch Technologies | Huntsville, AL | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Real Estate Data Analyst Intern](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250889) | Newmark Group | London, UK | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Software Engineer Intern - AI Experience Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) | Smartsheet | Bellevue, WA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Software Development Intern](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267) | Veradigm | Raleigh, NC | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [AI Product Manager Intern](https://lifeattiktok.com/search/7717548092419442949) | TikTok | San Jose, CA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Agentic AI Intern](https://synopsys.avature.net/careers/JobDetail/20082) | Synopsys | Sunnyvale, CA | Internship | SimplifyJobs | Master's, PhD |
-| Dec 11 | [Environmental Data Management Student Assistant Intern](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107993) | Lawrence Berkeley National Laboratory | Berkeley, CA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Radio Frequency Integrated Circuit Design Co-op](https://careers.skyworksinc.com/job/Andover-RFIC-Design-6-month-SummerFall-Co-op-(June-'27-Dec-'27)-MA-01810/1458003300/?ats=successfactors) | Skyworks | Andover, MA | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
-| Dec 11 | [GPU-Accelerated Design Analysis & Verification Intern](https://synopsys.avature.net/careers/JobDetail/20084) | Synopsys | Sunnyvale, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
-| Dec 11 | [Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185) | Genentech | South SF | Internship | SimplifyJobs | PhD |
-| Dec 11 | [Technical Development Intern - Pharma - Engineering and Computer Science Focus](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522) | Genentech | South SF | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [2027 Summer Intern - AIBT](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT_202612-131320) | Genentech | South SF | Internship | SimplifyJobs | PhD |
-| Dec 11 | [Applied AI Research Intern](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121) | CME Group | Chicago, IL | Internship | SimplifyJobs | Master's, PhD |
-| Dec 11 | [Electrical Engineer Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8980583002) | Atoms | SF | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [AI Research Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8982023002) | Atoms | SF, Mountain View, CA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Machine Learning PhD Intern - LLMs & Generative AI](https://job-boards.greenhouse.io/truveta/jobs/6290567004) | Truveta | Seattle, WA | Internship | SimplifyJobs | PhD |
-| Dec 11 | [AI Research Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8982022002) | Atoms | SF, Mountain View, CA | Internship | SimplifyJobs | PhD |
-| Dec 11 | [Optical Sensing Hardware Developer Co-op](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) | Nokia | New Providence, NJ | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Fintech Platforms Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594) | T-Mobile | Frisco, TX | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952) | Northrop Grumman | Melbourne, FL | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Market Intelligence AI Research Fellow](https://careers.viasat.com/jobs/11930?icims=1&lang=en-us) | ViaSat | California | Data/ML | SimplifyJobs | - |
-| Dec 11 | [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171) | T-Mobile | Overland Park, KS | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Application Developer Intern](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) | APEX Analytix | Greensboro, NC | Internship | SimplifyJobs | - |
-| Dec 11 | [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437) | T-Mobile | Atlanta, GA | Internship | SimplifyJobs | - |
-| Dec 11 | [Data Science Intern - Engineering Services](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) | Philadelphia Gas Works | Philadelphia, PA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) | KLA | Ann Arbor, MI | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
-| Dec 11 | [Software Engineer Intern](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) | Mastercard | Toronto, ON, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Market Data and Product Value Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) | Barry-Wehmiller | Green Bay, WI | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 11 | [Software Engineer Intern - Agent Platform](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true) | Rescale | Remote in USA | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [Intern](https://jobs.uhsinc.com/jobs/400404?icims=1&lang=en-us) | Universal Health Services | Champaign, IL | Internship | SimplifyJobs | - |
-| Dec 11 | [EUV End to End Industrialization Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929) | ASML | Hillsboro, OR | Internship | SimplifyJobs | Bachelor's |
-| Dec 11 | [EUV Software Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) | ASML | San Diego, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
-| … | *+5367 more — use [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/) to browse all* | | | | | |
+| Dec 12 | [Product Engineer Intern - Applications Engineering](https://www.tesla.com/careers/search/job/292724) | Tesla | Fremont, CA | Internship | SimplifyJobs | Bachelor's |
+| Dec 12 | [Digital Product Analytics Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) | Tiffany & Co. | NYC | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 12 | [MBA Internship - Global Pricing & Product Reporting Analytics](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210) | Tiffany & Co. | NYC | Internship | SimplifyJobs | Bachelor's |
+| Dec 12 | [Product Marketing Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168) | Tiffany & Co. | NYC | Internship | SimplifyJobs | Bachelor's |
+| Dec 12 | [Controls/Robotics Intern](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true) | Terranova | Berkeley, CA | Internship | SimplifyJobs | Bachelor's |
+| Dec 12 | [Embedded Systems Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) | Terranova | Berkeley, CA | Internship | SimplifyJobs | Bachelor's |
+| Dec 12 | [Software Engineer - Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) | Oracle | Nashville, TN | DevOps/Infra | SimplifyJobs | - |
+| Dec 12 | [Software Engineer - Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971) | Oracle | Nashville, TN | DevOps/Infra | SimplifyJobs | - |
+| Dec 12 | [Contract Project Technician](https://ats.rippling.com/raptor-maps-inc/jobs/0d13bdef-07cb-437c-874d-4546206a30e9) | Raptor Maps | Boston, MA, Austin, TX, Denver, CO | Data/ML | SimplifyJobs | - |
+| Dec 12 | [Silicon Prototyping Engineer](https://jobs.apple.com/en-us/details/200698951) | Apple | Cupertino, CA | Software Engineering | SimplifyJobs | Bachelor's |
+| Dec 12 | [Wireless SOC Design Verification Engineer](https://jobs.apple.com/en-us/details/200699199) | Apple | Irvine, CA, Sunnyvale, CA, San Diego, CA | Software Engineering | SimplifyJobs | Bachelor's |
+| Dec 12 | [Platform Software Engineer Intern](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768) | Oracle | United States | Internship | SimplifyJobs | Bachelor's |
+| Dec 12 | [Application Software Engineer New Grad Intern](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769) | Oracle | United States | Internship | SimplifyJobs | Bachelor's |
+| Dec 12 | [Embedded Systems Intern – Summer 2027](https://jobright.ai/jobs/info/6b1dacde2e69ff207dfbdd49?utm_campaign=1079&utm_source=git) | Terranova | Berkeley, California, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Intern, Client Implementations](https://jobright.ai/jobs/info/6b1b68b223fec64f943f9641?utm_campaign=1079&utm_source=git) | The Clearing House | New York City, NY, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 12 | [Capabilities and Innovation Intern](https://jobright.ai/jobs/info/6b1d9bb55ce7b69084da00ba?utm_campaign=1079&utm_source=git) | Vexra Engineering | Mayfield Heights, OH, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineer, Intern - Summer 2027 - 30942 Job Details / HII's Mission Technologies division](https://jobright.ai/jobs/info/6b1247d1ceef8eadd2d73c93?utm_campaign=1079&utm_source=git) | Mission Technologies, a division of HII | Crane, IN, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [2027 Newell Brands Intern- Sales AI & Analytics Developer Intern](https://jobright.ai/jobs/info/6ad8b3d5950ef68d5184980b?utm_campaign=1079&utm_source=git) | Newell Brands | Huntersville, NC, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineer (SkillBridge Intern) - 23875](https://jobright.ai/jobs/info/6af54c19a3cce217be6c9274?utm_campaign=1079&utm_source=git) | Mission Technologies, a division of HII | Roanoke, Virginia, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Compiler Software Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6b07637cfbcb892eea5e2b61?utm_campaign=1079&utm_source=git) | NVIDIA | Redmond, WA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineering Intern III, Summer 2027 (Onsite)](https://jobright.ai/jobs/info/6ac64b724ac55253f5d79635?utm_campaign=1079&utm_source=git) | BAE Systems | Fort Wayne, IN, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineer, DL Kernel Libraries - New College Grad 2027](https://jobright.ai/jobs/info/6b076ee62c2b1d2eebe14f8a?utm_campaign=1079&utm_source=git) | NVIDIA | Santa Clara, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineer Intern](https://jobright.ai/jobs/info/6ae6009377c09cb3bd4b4ce2?utm_campaign=1079&utm_source=git) | Docusign | Seattle, WA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 12 | [PhD Research Intern, Architecture – 2027](https://jobright.ai/jobs/info/6b07352d08b131a5c6578a84?utm_campaign=1079&utm_source=git) | NVIDIA | Santa Clara, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [2027 Software Engineering Co-Op](https://jobright.ai/jobs/info/6abebb038ff3fb9b3bc753f3?utm_campaign=1079&utm_source=git) | Mercury Systems | Andover, MA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Intern - Software/ Computer Engineering, Computer Science](https://jobright.ai/jobs/info/6a9b18e490a313642c658913?utm_campaign=1079&utm_source=git) | General Atomics | San Diego, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Performance Tools Intern](https://jobright.ai/jobs/info/6a70d5071003bd7b70d6cdd4?utm_campaign=1079&utm_source=git) | Etched | San Jose, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Intern- Software Engineer, Front-End](https://jobright.ai/jobs/info/6b184df76e492f1d10aa7f5e?utm_campaign=1079&utm_source=git) | Symbotic | Austin, TX, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineering Intern IV, (Summer 2027) Onsite](https://jobright.ai/jobs/info/6b08bfd50bb3d71a6231bf7c?utm_campaign=1079&utm_source=git) | BAE Systems | Nashua, NH, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [(DoW SkillBridge), Specialist, Integration & Test Engineer](https://jobright.ai/jobs/info/6b033515f4f339a8f62b3db1?utm_campaign=1079&utm_source=git) | L3Harris Technologies | Herndon, VA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [(DoW SkillBridge), Specialist, Integration & Test Engineer Job Details / L3HHCM20](https://jobright.ai/jobs/info/6b140b1a77e3753873e20447?utm_campaign=1079&utm_source=git) | L3Harris Technologies | Herndon, VA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Engineering & Technology Co-op Spring Opportunities (Jan-Jun 2027)](https://jobright.ai/jobs/info/6aac54872e757fcb5c8b5130?utm_campaign=1079&utm_source=git) | SharkNinja | Needham, MA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6ae394add7424a2a828e1161?utm_campaign=1079&utm_source=git) | STERIS | Plymouth, MN, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineering Intern III, Summer 2027](https://jobright.ai/jobs/info/6ae3bb3477c09cb3bd4a8a3f?utm_campaign=1079&utm_source=git) | BAE Systems | Nashua, NH, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineer & Computer Science - Summer 2027 Intern](https://jobright.ai/jobs/info/6a8e183125fc4e7ae3dbfac6?utm_campaign=1079&utm_source=git) | Honeywell Technologies | United States · Remote | Internship | jobright-ai | - |
+| Dec 12 | [Software Development Intern - Digital Grid Management - Summer 2027](https://jobright.ai/jobs/info/6aaaeb05f6bd9d2d17c1a5b7?utm_campaign=1079&utm_source=git) | Aspen Technology | Medina, MN, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Intern - Software Engineer, Summer 2027](https://jobright.ai/jobs/info/6abd66684ac55253f5d5d3a7?utm_campaign=1079&utm_source=git) | Enterprise Mobility | St. Louis, MO, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 12 | [Intern – Website Maintenance and Innovation](https://jobright.ai/jobs/info/6af7376e3ba46d7b6c164328?utm_campaign=1079&utm_source=git) | North Central Texas Council of Governments | Arlington, TX, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Summer 2027 Software Development Intern](https://jobright.ai/jobs/info/6aabffbc3e3ce93970c7b137?utm_campaign=1079&utm_source=git) | Imagine | Shakopee, MN, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Developer Intern](https://jobright.ai/jobs/info/6aad1a542e757fcb5c8b6edc?utm_campaign=1079&utm_source=git) | Dayton Freight Lines, Inc. | Dayton, OH, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Quality Assurance Internship](https://jobright.ai/jobs/info/6ac9523a6355f8776ff188cb?utm_campaign=1079&utm_source=git) | Freudenberg Performance Materials | Durham, NC, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Development Intern](https://jobright.ai/jobs/info/6ae3b656d7424a2a828e2523?utm_campaign=1079&utm_source=git) | NorthPoint Development | Kansas City, MO, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [IT Intern - Summer 2027](https://jobright.ai/jobs/info/6b00761589d8ca1e84956428?utm_campaign=1079&utm_source=git) | Parker Hannifin | Woburn, MA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Algorithm Embedded Intern](https://jobright.ai/jobs/info/6b008e930f536e0ba7275053?utm_campaign=1079&utm_source=git) | STMicroelectronics | Santa Clara, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Algorithm Embedded Intern](https://jobright.ai/jobs/info/6b008e673a9a0230ab0285bd?utm_campaign=1079&utm_source=git) | STMicroelectronics | Santa Clara, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Embedded Software Sensor Algorithm Intern](https://jobright.ai/jobs/info/6b008e6ae0dc961959281fc6?utm_campaign=1079&utm_source=git) | STMicroelectronics | Santa Clara, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineer Intern, Systems and Infrastructure (PhD)](https://jobright.ai/jobs/info/6b1b5a768a4d453428b01acd?utm_campaign=1079&utm_source=git) | Meta | Bellevue, WA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Firmware Engineer Co-op](https://jobright.ai/jobs/info/6aee0acfc7498922fe0c73e1?utm_campaign=1079&utm_source=git) | Beckman Coulter Life Sciences | Indianapolis, IN, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Design Engineer Intern (Summer 2027)](https://jobright.ai/jobs/info/6b00e67ea512f514bbde150a?utm_campaign=1079&utm_source=git) | Tektronix | Beaverton, OR, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [IS/IT Intern - Summer 2027 - Franklin, TN](https://jobright.ai/jobs/info/6ac6d795372c01f6cd73f661?utm_campaign=1079&utm_source=git) | Nissan Motor Corporation | Franklin, TN, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineering Intern (Web/Mobile)](https://jobright.ai/jobs/info/6b13371464a918e3999f9785?utm_campaign=1079&utm_source=git) | Garmin | Yarmouth, ME, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Gameplay Engineer - 2027 Summer Internship](https://jobright.ai/jobs/info/6ae4d4b677c09cb3bd4af46d?utm_campaign=1079&utm_source=git) | Obsidian Entertainment | Irvine, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [2027 Summer Internship - Software Engineer](https://jobright.ai/jobs/info/6aa9b7033387a3d9b67d646f?utm_campaign=1079&utm_source=git) | Q2 | Austin, TX, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineering Intern](https://jobright.ai/jobs/info/6ac5387e0e027c0f3b3ad915?utm_campaign=1079&utm_source=git) | Meta | Bellevue, WA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Summer 2027: R&D Software Engineering (GPU) Internship](https://jobright.ai/jobs/info/6b1b62348bc4b81ca05a0c09?utm_campaign=1079&utm_source=git) | Synopsys Inc | Sunnyvale, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [2027 Summer Intern – Autonomous Driving Software Engineer (Bachelor's & Master's)](https://jobright.ai/jobs/info/6ac7ba4e51a1b3e4219ee220?utm_campaign=1079&utm_source=git) | General Motors | Sunnyvale, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 12 | [Summer 2027: Software Engineering Intern - Full Stack](https://jobright.ai/jobs/info/6aa8275a82e82a31997c42f0?utm_campaign=1079&utm_source=git) | Intuit | Mountain View, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 12 | [2027 Summer Intern - Human Machine Teaming - 6532](https://jobright.ai/jobs/info/6b00877fe0dc961959281b6a?utm_campaign=1079&utm_source=git) | Shield | Arlington, VA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineer Intern](https://jobright.ai/jobs/info/6ae47ca4fb2cd420ace57843?utm_campaign=1079&utm_source=git) | KLA | Milpitas, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Computer Science Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6af353a710c7aed778619623?utm_campaign=1079&utm_source=git) | Shape Corp. | Grand Haven, MI, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Project Engineer Intern (Summer 2027)](https://jobright.ai/jobs/info/6aaafffe8e1bf0f764af7cb7?utm_campaign=1079&utm_source=git) | Toyota Automated Logistics | Louisville, KY, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Intern - Application Integration Developer](https://jobright.ai/jobs/info/6ae3b1fac3139b475b5af717?utm_campaign=1079&utm_source=git) | Danaher | Brea, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineering Intern](https://jobright.ai/jobs/info/6aa8b51d17ddad6a8a47cd5c?utm_campaign=1079&utm_source=git) | Danaher | Chaska, MN, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineering Intern](https://jobright.ai/jobs/info/6ac91117d4a5a03707410887?utm_campaign=1079&utm_source=git) | Danaher | Vista, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Summer Intern- IT/Digital Technology (2027)](https://jobright.ai/jobs/info/6a908282d96ad228f1261a18?utm_campaign=1079&utm_source=git) | Air Products | Allentown, PA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software QA Co-op (Summer 2027)](https://jobright.ai/jobs/info/6ac96b61d4a5a037074124b2?utm_campaign=1079&utm_source=git) | Toyota Automated Logistics | Louisville, Kentucky, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 12 | [Embedded Firmware Engineering Intern](https://jobright.ai/jobs/info/6affab5b6f4ca73dfeb461e8?utm_campaign=1079&utm_source=git) | Brady Corporation | 700 Setzer Way, Lexington, KY 40508, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Development Intern](https://jobright.ai/jobs/info/6b1818c0d3076a5cf9a9f692?utm_campaign=1079&utm_source=git) | BradyPLUS | Milwaukee, WI, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [App Dev Intern - Summer 2027](https://jobright.ai/jobs/info/6aab0a6a8e1bf0f764af816f?utm_campaign=1079&utm_source=git) | Ruan Transportation Management Systems | Des Moines, IA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 12 | [Firmware Engineer Intern](https://jobright.ai/jobs/info/6b1818da37079c74d558a11a?utm_campaign=1079&utm_source=git) | BradyPLUS | Milwaukee, WI, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Quality Assurance Intern](https://jobright.ai/jobs/info/6b1818e475229156218a100d?utm_campaign=1079&utm_source=git) | BradyPLUS | Plymouth, MN, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Quality Assurance Intern](https://jobright.ai/jobs/info/6b1818cdf28a70c90949538e?utm_campaign=1079&utm_source=git) | BradyPLUS | Milwaukee, WI, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineer Intern (Global Payment) - 2027 Summer](https://jobright.ai/jobs/info/6b1a2fe263a63eb5748ece3c?utm_campaign=1079&utm_source=git) | ByteDance | San Jose, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineer Intern — Agentic Database](https://jobright.ai/jobs/info/6b00e8510ae14188d58c24f1?utm_campaign=1079&utm_source=git) | Teradata | San Diego, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Embedded Software - Engineering Intern](https://jobright.ai/jobs/info/6ac89d0eaf788e6ad3b57f52?utm_campaign=1079&utm_source=git) | Aptiv | Walnut Creek, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineering Intern — AI Observability](https://jobright.ai/jobs/info/6b00e84da512f514bbde15fa?utm_campaign=1079&utm_source=git) | Teradata | San Diego, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Information Technology Intern - Summer 2027](https://jobright.ai/jobs/info/6aabf8c895c707f49dfeebf7?utm_campaign=1079&utm_source=git) | Jewelers Mutual Group | Neenah, WI, United States · On Site | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineering Intern - Fabric Agentic Integration](https://jobright.ai/jobs/info/6b03be605da88988c83fddff?utm_campaign=1079&utm_source=git) | Teradata | San Diego, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 12 | [Tera Agents Software Engineering Intern](https://jobright.ai/jobs/info/6b03be5bba759e898387b918?utm_campaign=1079&utm_source=git) | Teradata | San Diego, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 12 | [Software Engineer Intern – Database Systems](https://jobright.ai/jobs/info/6b03be586300701fae1ae5a2?utm_campaign=1079&utm_source=git) | Teradata | San Diego, CA, United States · Hybrid | Internship | jobright-ai | - |
+| … | *+5321 more — use [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/) to browse all* | | | | | |
 
 </details>
 
@@ -196,9 +196,9 @@ Tracked source repositories (auto-updated each scrape). Inactive repos are archi
 
 **Active**
 
-- [New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) — last activity `2026-12-12`
-- [Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships) — last activity `2026-12-12`
-- [Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) — last activity `2026-12-12`
+- [New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) — last activity `2026-12-13`
+- [Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships) — last activity `2026-12-13`
+- [Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) — last activity `2026-12-13`
 
 <details>
 <summary>Archived (1)</summary>
@@ -211,10 +211,10 @@ Tracked source repositories (auto-updated each scrape). Inactive repos are archi
 
 **Active**
 
-- [2026-Data-Analysis-Internship](https://github.com/jobright-ai/2026-Data-Analysis-Internship) — last activity `2026-12-12`
-- [2026-Data-Analysis-New-Grad](https://github.com/jobright-ai/2026-Data-Analysis-New-Grad) — last activity `2026-12-12`
-- [2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) — last activity `2026-12-12`
-- [2026-Software-Engineer-New-Grad](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) — last activity `2026-12-12`
+- [2026-Data-Analysis-Internship](https://github.com/jobright-ai/2026-Data-Analysis-Internship) — last activity `2026-12-13`
+- [2026-Data-Analysis-New-Grad](https://github.com/jobright-ai/2026-Data-Analysis-New-Grad) — last activity `2026-12-13`
+- [2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) — last activity `2026-12-13`
+- [2026-Software-Engineer-New-Grad](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) — last activity `2026-12-13`
 - [Daily-H1B-Jobs-In-Tech](https://github.com/jobright-ai/Daily-H1B-Jobs-In-Tech) — last activity `2026-05-06`
 
 
