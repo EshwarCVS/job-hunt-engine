@@ -5,8 +5,8 @@ Your open-source job board for tech roles — internships, new grad, and experie
 **Website (sort & filter):** https://eshwarcvs.github.io/job-hunt-engine/
 
 <p>
-  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=last%20updated&message=2026-12-15&color=0A66C2" alt="Last updated" /></a>
-  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=jobs%20this%20month&message=5341&color=2ea44f" alt="Job count" /></a>
+  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=last%20updated&message=2026-12-16&color=0A66C2" alt="Last updated" /></a>
+  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=jobs%20this%20month&message=5229&color=2ea44f" alt="Job count" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/static/v1?label=license&message=MIT&color=informational" alt="License" /></a>
   <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=website&message=GitHub%20Pages&color=222" alt="Website" /></a>
   <img src="https://img.shields.io/static/v1?label=sources&message=Simplify%20%C2%B7%20jobright%20%C2%B7%20LinkedIn%20%C2%B7%20Community&color=6f42c1" alt="Sources" />
@@ -41,20 +41,33 @@ This project stays useful when the community helps. We especially need:
 
 ## December 2026 Jobs
 
-> **5341** active listings · newest first · previous month: _no prior archive yet_ ·
+> **5229** active listings · newest first · previous month: _no prior archive yet_ ·
 > full list with **sort & filter**: [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/)
 
 <details open>
-<summary><strong>Job listings</strong> (click to collapse / expand) — preview of 80 / 5341</summary>
+<summary><strong>Job listings</strong> (click to collapse / expand) — preview of 80 / 5229</summary>
 
 | Date | Role | Company | Location / Type | Category | Source | Info |
 |------|------|---------|-----------------|----------|--------|------|
+| Dec 16 | [Semiconductor Device Engineering Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) | onsemi | Scottsdale, AZ | Internship | SimplifyJobs | Master's |
+| Dec 16 | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622146/software-engineering-intern) | Amazon | SF | Internship | SimplifyJobs | Bachelor's |
+| Dec 16 | [Data Analyst Intern](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) | WPS Health Solutions | Madison, WI | Internship | SimplifyJobs | Bachelor's |
+| Dec 16 | [Software Engineer Intern - Agentic Robotics](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true) | Collaborative Robotics | Santa Clara, CA | Internship | SimplifyJobs | Master's, PhD, Master's |
+| Dec 16 | [AI Research Engineer Intern](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) | Collaborative Robotics | Seattle, WA | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
+| Dec 16 | [Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true) | Collaborative Robotics | Santa Clara, CA | Internship | SimplifyJobs | Bachelor's |
+| Dec 16 | [Software Engineer Intern - Autonomy](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true) | Collaborative Robotics | Santa Clara, CA | Internship | SimplifyJobs | - |
+| Dec 16 | [Software Engineer Intern - Autonomy](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true) | Collaborative Robotics | Santa Clara, CA | Internship | SimplifyJobs | - |
+| Dec 16 | [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000167342199) | Intuitive Surgical | Sunnyvale, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
+| Dec 16 | [Validation Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) | Ambiq | Austin, TX | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 16 | [Research Engineer Intern](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom-London/Research-Engineering-Intern_JREQ206472) | Thomson Reuters | London, UK, Zug, Switzerland | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 16 | [Applied Scientist](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) | Amazon | Boston, MA, Seattle, WA, SF +3 more | Software Engineering | SimplifyJobs | PhD |
+| Dec 16 | [Associate Product Manager - Technical](https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true) | Cheiron | Los Altos, CA | Software Engineering | SimplifyJobs | Bachelor's |
+| Dec 15 | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | Oscar Health | NYC | Internship | SimplifyJobs | Bachelor's, Master's |
 | Dec 15 | [Camera Systems Engineering Intern](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true) | Skydio | San Mateo, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
 | Dec 15 | [Ecommerce Product Intern](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) | Carnival Corporation | Fort Lauderdale, FL | Internship | SimplifyJobs | - |
 | Dec 15 | [Casino Marketing Analytics & AI Automation Intern](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) | Carnival Corporation | Seattle, WA, Miami, FL, Doral, FL +1 more | Internship | SimplifyJobs | - |
 | Dec 15 | [Engineering AI Development Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors) | Celestica | Toronto, ON, Canada | Internship | SimplifyJobs | - |
 | Dec 15 | [Software Engineer Intern](https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?ats=successfactors) | AMETEK | Leicester, UK | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 15 | [Supply Chain Management Data Analyst Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors) | Celestica | Toronto, ON, Canada | Internship | SimplifyJobs | Bachelor's |
 | Dec 15 | [Student Intern - Software & Hardware Engineer](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors) | Celestica | Austin, TX | Internship | SimplifyJobs | Bachelor's |
 | Dec 15 | [AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) | Celestica | Ontario, Canada | Internship | SimplifyJobs | - |
 | Dec 15 | [Engineering Data Analytics Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) | Celestica | Toronto, ON, Canada | Internship | SimplifyJobs | Bachelor's |
@@ -77,59 +90,46 @@ This project stays useful when the community helps. We especially need:
 | Dec 15 | [Quantum Physicist Intern](https://apply.workable.com/coldquanta/j/084601DB2C/apply) | Infleqtion | Madison, WI | Internship | SimplifyJobs | - |
 | Dec 15 | [Test Automation Engineer Intern](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) | Infleqtion | Louisville, CO | Internship | SimplifyJobs | - |
 | Dec 15 | [Software Engineer Intern](https://apply.workable.com/coldquanta/j/C9C9A6A200/apply) | Infleqtion | Boulder, CO | Internship | SimplifyJobs | - |
-| Dec 15 | [Junior AI-Native Software Engineer](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors) | Capgemini | NYC, Atlanta, GA | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 15 | [Embedded Systems Engineer](https://jobs.apple.com/en-us/details/200698884) | Apple | Austin, TX | Embedded/HW | SimplifyJobs | Bachelor's |
-| Dec 15 | [Engineering Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Engineering-Technician_R2633441) | Applied Materials | Austin, TX | Software Engineering | SimplifyJobs | - |
-| Dec 15 | [Automotive Lab Engineering Specialist](https://apply.workable.com/cienet/j/3574B34D3D/apply) | CIeNET International | Toronto, ON, Canada | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 15 | [Engineering Technician 1](https://recruiting2.ultipro.com/ULT1005UCH/JobBoard/93be8725-1d6c-4162-aba5-e796cf8ea1b5/OpportunityDetail?opportunityId=f521d89d-ca31-41bf-97b5-1d6e89dbe15a) | Ultra Clean Holdings | Hillsboro, OR | Software Engineering | SimplifyJobs | - |
-| Dec 15 | [Engineer Graduate Development Program - Program/Project Mgmt](https://careers.celestica.com/job/San-Jose-Engineer,-ProgramProject-Mgmt-Graduate-Development-Program-CA-95101/1457353633/?ats=successfactors) | Celestica | San Jose, CA | Software Engineering | SimplifyJobs | MBA, Bachelor's |
-| Dec 15 | [Software Engineer Graduate Development Program - Software](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) | Celestica | Austin, TX | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 15 | [Engineer New Grad - Electrical Design](https://careers.celestica.com/job/Maple-Grove-Engineer,-Electrical-Design-Graduate-Development-Program-MN/1455332833/?ats=successfactors) | Celestica | Maple Grove, MN | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 15 | [Engineer Graduate Development Program - Electrical Design](https://careers.celestica.com/job/Richardson-Engineer,-Electrical-Design-Graduate-Development-Program-TX-75080/1457029333/?ats=successfactors) | Celestica | Richardson, TX | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 15 | [Software Engineer - Switch Design](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors) | Super Micro Computer | San Jose, CA | Software Engineering | SimplifyJobs | Bachelor's, Master's |
-| Dec 15 | [Software Engineer](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors) | Super Micro Computer | San Jose, CA | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 15 | [Data Graduate](https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Data-Graduate-S1-4NB/1379804357/?ats=successfactors) | HSBC | Sheffield, UK | Data/ML | SimplifyJobs | Bachelor's |
-| Dec 15 | [Java Developer – Intermediate & Senior - Junior](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4562092) | AVUM | Remote in USA | Software Engineering | SimplifyJobs | - |
-| Dec 14 | [IT Application Business Analyst Developer Co-op](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0) | Commonwealth of Massachusetts | Boston, MA | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Optimization Undergraduate Intern - Analytics & Recruitment Solutions - Data Analytics](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Optimization--Analytics---Recruitment-Solutions-Undergraduate---Data-Analytics_4969192) | Pfizer | United Kingdom | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Global Retail Client Experience Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) | Tiffany & Co. | NYC | Internship | SimplifyJobs | Bachelor's, Bachelor's |
-| Dec 14 | [Developer Co-op - Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1) | Royal Bank of Canada | Toronto, ON, Canada | Internship | SimplifyJobs | - |
-| Dec 14 | [Capital Markets Co-op - QTS - Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035) | Royal Bank of Canada | Toronto, ON, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Quantitative Technology Services Co-op - Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042) | Royal Bank of Canada | Montreal, QC, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Machine Learning Software Engineer Co-op - Machine Learning Software Engineer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1) | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 14 | [Wealth Management Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1) | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Technology Intern - Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1) | Royal Bank of Canada | Toronto, ON, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Technology & Operations Developer Co-op - Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1) | Royal Bank of Canada | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada +2 more | Internship | SimplifyJobs | - |
-| Dec 14 | [Robotics Research Co-op - Physical AI](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) | Rockwell Automation | Waterloo, ON, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Data Engineer Intern - Operations Engineering](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) | Invenergy | Chicago, IL | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Applied AI Intern - Enterprise Analytics & AI](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) | Invenergy | Chicago, IL | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Pretraining Infrastructure Researcher Intern](https://jobs.ashbyhq.com/hoyoverse/1d684f49-4b83-4b89-8c4e-64ae3e972694/application?embed=true) | HoYoverse | Mountain View, CA | Internship | SimplifyJobs | Master's, PhD |
-| Dec 14 | [Robotics Research Co-op - Physical AI](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1) | Rockwell Automation | Waterloo, ON, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Quantitative Technology Services Co-op - Software Developer](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042-1) | Royal Bank of Canada | Montreal, QC, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Machine Learning Software Engineer Co-op](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2) | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 14 | [Technology & Operations Developer Co-op - Software Developer](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-2) | Royal Bank of Canada | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada +2 more | Internship | SimplifyJobs | - |
-| Dec 14 | [Wealth Management Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-2) | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | Internship | SimplifyJobs | - |
-| Dec 14 | [Wealth Management Intern - Technology/Developer](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2) | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Quantitative Technology Services Co-op - Capital Markets](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) | Royal Bank of Canada | Toronto, ON, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Software Developer Co-op](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-2) | Royal Bank of Canada | Toronto, ON, Canada | Internship | SimplifyJobs | - |
-| Dec 14 | [Technical Operations Co-op - PCO National Office](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2) | Royal Bank of Canada | Montreal, QC, Canada, Toronto, ON, Canada, Mississauga, ON, Canada +1 more | Internship | SimplifyJobs | - |
-| Dec 14 | [Data Analyst Intern](https://www.tesla.com/careers/search/job/291817) | Tesla | London, UK | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 14 | [Software Engineer Intern](https://www.tesla.com/careers/search/job/291816) | Tesla | London, UK | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 14 | [Data Science & Software Engineer Intern](https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply) | Frazer-Nash Consultancy | Leatherhead, UK | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Electrical Engineering Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919) | Parsons | Huntsville, AL | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [AI & Business Systems Development Intern](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) | Tampa International Forest Products | Tampa, FL | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 14 | [Software Engineering and Data Intern](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) | Freddie Mac | McLean, VA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 14 | [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008) | Northrop Grumman | Linthicum Heights, MD | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Data Analyst Co-op Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150-1) | Royal Bank of Canada | Toronto, ON, Canada | Internship | SimplifyJobs | - |
-| Dec 14 | [Data Scientist Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133) | Royal Bank of Canada | Toronto, ON, Canada | Internship | SimplifyJobs | - |
-| Dec 14 | [Data Analyst Intern - Personal Banking](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1) | Royal Bank of Canada | Toronto, ON, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Business Intelligence Developer/Engineer Intern - Cdo](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1) | Royal Bank of Canada | Toronto, ON, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Product Management Analyst Intern - CDO](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1) | Royal Bank of Canada | Toronto, ON, Canada | Internship | SimplifyJobs | - |
-| Dec 14 | [Data Engineer Intern](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us) | Medpace | Cincinnati, OH | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [R&D Software Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1) | Baxter International | Raleigh, NC | Internship | SimplifyJobs | Bachelor's |
-| Dec 14 | [Macro Data Analyst Intern](https://boards.greenhouse.io/point72/jobs/8985097002) | Point72 | London, UK | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 14 | [GST Graduate Assistant Intern - Media](https://tcuscareers-touro.icims.com/jobs/14159/job?mobile=true&needsRedirect=false) | Touro University | NYC | Internship | SimplifyJobs | Bachelor's |
-| … | *+5261 more — use [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/) to browse all* | | | | | |
+| Dec 15 | [Data Science Intern](https://jobs.smartrecruiters.com/RedBull/744000167090889) | Red Bull | Morristown, NJ | Internship | SimplifyJobs | - |
+| Dec 15 | [Software Engineer Intern](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) | Unisys | Eagan, MN | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 15 | [Customer and Digital Data Science Intern](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301) | Barclays | London, UK | Internship | SimplifyJobs | - |
+| Dec 15 | [Corporate Summer Internship Program - Mortgage Servicing Analytics Intern](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326) | M&T Bank | Amherst, NY | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 15 | [Machine Learning Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206) | Whisker | Auburn Hills, MI | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 15 | [Graduate Research and Software Development Intern - Ops-Sw](https://siemens.avature.net/en_US/externaljobs/JobDetail/533027) | Siemens | Livonia, MI | Internship | SimplifyJobs | Master's, PhD |
+| Dec 15 | [Engineering Intern](https://csmc.bamboohr.com/careers/66/) | Canadian Strategic Missions | Waterloo, ON, Canada | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
+| Dec 15 | [Software Engineer Intern](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc) | RFA Engineering | Dubuque, IA | Internship | SimplifyJobs | Bachelor's |
+| Dec 15 | [Software Development/Engineer Intern](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) | CACI | Remote in USA | Internship | SimplifyJobs | - |
+| Dec 15 | [Investment Management Intern - AI Fixed Income](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) | Mackenzie Investments | Montreal, QC, Canada | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 15 | [Ecommerce Intern](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) | Avis Budget Group | Parsippany-Troy Hills, NJ | Internship | SimplifyJobs | - |
+| Dec 15 | [Digital Technology Solutions Level 6 Apprentice - Software Engineering](https://bloomberg.avature.net/careers/JobDetail/46587) | Bloomberg | London, UK | Software Engineering | SimplifyJobs | - |
+| Dec 15 | [Developer Intern](https://jobs.smartrecruiters.com/Acumatica/744000167242234) | Acumatica | Montreal, QC, Canada | Internship | SimplifyJobs | - |
+| Dec 15 | [Student Cloud Data Integration and Infrastructure Analytics Intern](https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1) | University of Arkansas | Fayetteville, AR | Internship | SimplifyJobs | - |
+| Dec 15 | [Software Developer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) | Motorola Solutions | Utah | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
+| Dec 15 | [Embedded Electronics Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530) | Renesas Electronics | Bourne End, UK | Internship | SimplifyJobs | Bachelor's |
+| Dec 15 | [Applied Scientist Intern - Robust Multi-Person Detection](https://apply.careers.microsoft.com/careers/job/1970393557138162) | Microsoft | Cambridge, UK | Internship | SimplifyJobs | Master's, PhD |
+| Dec 15 | [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) | Microsoft | Cambridge, UK | Internship | SimplifyJobs | PhD |
+| Dec 15 | [Software Engineer Intern](https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false) | General Dynamics Mission Systems | Dedham, MA | Internship | SimplifyJobs | Bachelor's |
+| Dec 15 | [Applied Machine Learning/Computer Science PhD Intern](https://job-boards.greenhouse.io/cartesiansystems/jobs/4525981009) | Cartesian Systems | Cambridge, MA | Internship | SimplifyJobs | PhD |
+| Dec 15 | [Master's Level Intern - Data Science & AI](https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e) | Lands' End | Dodgeville, WI | Internship | SimplifyJobs | Master's |
+| Dec 15 | [Manufacturing Software Engineering Intern](https://apply.workable.com/raveaerospace/j/D583C1C288/apply) | RAVE Aerospace | Brea, CA | Internship | SimplifyJobs | Bachelor's |
+| Dec 15 | [GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) | Scotiabank | Toronto, ON, Canada | Internship | SimplifyJobs | - |
+| Dec 15 | [Applied AI Engineer Intern](https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true) | Silna Health | NYC | Internship | SimplifyJobs | - |
+| Dec 15 | [Tax Technology Enabled Delivery Co-op - Non-Cpa](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) | PricewaterhouseCoopers (PwC) | Toronto, ON, Canada | Internship | SimplifyJobs | - |
+| Dec 15 | [Medical Device Electrical Engineer Intern](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) | Vantage MedTech | Olathe, KS | Internship | SimplifyJobs | Bachelor's |
+| Dec 15 | [Digital Assets Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735679) | Lactalis | Buffalo, NY | Internship | SimplifyJobs | Bachelor's |
+| Dec 15 | [Product Management Leadership Program Intern](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) | GE Vernova | Schenectady, NY | Internship | SimplifyJobs | Bachelor's, MBA |
+| Dec 15 | [Research Science Intern - Optimization and ML](https://www.metacareers.com/jobs/1209043004893414) | Meta | Redmond, WA | Internship | SimplifyJobs | - |
+| Dec 15 | [Optical Engineer Intern - AR Display Engines](https://www.metacareers.com/jobs/3579602805553049) | Meta | Redmond, WA | Internship | SimplifyJobs | - |
+| Dec 15 | [Research Scientist Intern - Physical Foundational Model](https://www.metacareers.com/jobs/2220426085498247) | Meta | Redmond, WA | Internship | SimplifyJobs | - |
+| Dec 15 | [Procurement Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) | Royal Bank of Canada | Toronto, ON, Canada | Internship | SimplifyJobs | - |
+| Dec 15 | [Software Engineer Co-op - Hardware Test](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) | Shield AI | Seattle, WA | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 15 | [Product Management Leadership Program Intern](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2) | GE Vernova | Schenectady, NY | Internship | SimplifyJobs | Bachelor's, MBA |
+| Dec 15 | [Product Management Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) | Samsung | Plano, TX | Internship | SimplifyJobs | MBA |
+| Dec 15 | [Open Data Engineer Intern](https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false) | Metropolitan Transportation Authority | NYC | Internship | SimplifyJobs | Bachelor's |
+| Dec 15 | [Data Science & Engineering Intern - Market Planning & Operations](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | Corcept Therapeutics | Redwood City, CA | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 15 | [Rev Ops Launch Intern - Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) | CrowdStrike | Sunnyvale, CA | Internship | SimplifyJobs | Bachelor's |
+| Dec 15 | [Software Engineer Intern](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true) | Air Space Intelligence | Boston, MA | Internship | SimplifyJobs | - |
+| … | *+5149 more — use [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/) to browse all* | | | | | |
 
 </details>
 
@@ -196,9 +196,9 @@ Tracked source repositories (auto-updated each scrape). Inactive repos are archi
 
 **Active**
 
-- [New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) — last activity `2026-12-15`
-- [Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships) — last activity `2026-12-15`
-- [Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) — last activity `2026-12-15`
+- [New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) — last activity `2026-12-16`
+- [Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships) — last activity `2026-12-16`
+- [Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) — last activity `2026-12-16`
 
 <details>
 <summary>Archived (1)</summary>
@@ -211,10 +211,10 @@ Tracked source repositories (auto-updated each scrape). Inactive repos are archi
 
 **Active**
 
-- [2026-Data-Analysis-Internship](https://github.com/jobright-ai/2026-Data-Analysis-Internship) — last activity `2026-12-15`
-- [2026-Data-Analysis-New-Grad](https://github.com/jobright-ai/2026-Data-Analysis-New-Grad) — last activity `2026-12-15`
-- [2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) — last activity `2026-12-15`
-- [2026-Software-Engineer-New-Grad](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) — last activity `2026-12-15`
+- [2026-Data-Analysis-Internship](https://github.com/jobright-ai/2026-Data-Analysis-Internship) — last activity `2026-12-16`
+- [2026-Data-Analysis-New-Grad](https://github.com/jobright-ai/2026-Data-Analysis-New-Grad) — last activity `2026-12-16`
+- [2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) — last activity `2026-12-16`
+- [2026-Software-Engineer-New-Grad](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) — last activity `2026-12-16`
 - [Daily-H1B-Jobs-In-Tech](https://github.com/jobright-ai/Daily-H1B-Jobs-In-Tech) — last activity `2026-05-06`
 
 
