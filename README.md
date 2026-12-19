@@ -5,8 +5,8 @@ Your open-source job board for tech roles — internships, new grad, and experie
 **Website (sort & filter):** https://eshwarcvs.github.io/job-hunt-engine/
 
 <p>
-  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=last%20updated&message=2026-12-18&color=0A66C2" alt="Last updated" /></a>
-  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=jobs%20this%20month&message=5330&color=2ea44f" alt="Job count" /></a>
+  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=last%20updated&message=2026-12-19&color=0A66C2" alt="Last updated" /></a>
+  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=jobs%20this%20month&message=5370&color=2ea44f" alt="Job count" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/static/v1?label=license&message=MIT&color=informational" alt="License" /></a>
   <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=website&message=GitHub%20Pages&color=222" alt="Website" /></a>
   <img src="https://img.shields.io/static/v1?label=sources&message=Simplify%20%C2%B7%20jobright%20%C2%B7%20LinkedIn%20%C2%B7%20Community&color=6f42c1" alt="Sources" />
@@ -41,95 +41,95 @@ This project stays useful when the community helps. We especially need:
 
 ## December 2026 Jobs
 
-> **5330** active listings · newest first · previous month: _no prior archive yet_ ·
+> **5370** active listings · newest first · previous month: _no prior archive yet_ ·
 > full list with **sort & filter**: [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/)
 
 <details open>
-<summary><strong>Job listings</strong> (click to collapse / expand) — preview of 80 / 5330</summary>
+<summary><strong>Job listings</strong> (click to collapse / expand) — preview of 80 / 5370</summary>
 
 | Date | Role | Company | Location / Type | Category | Source | Info |
 |------|------|---------|-----------------|----------|--------|------|
-| Dec 18 | [Electrical Engineer Intern](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | Planet Labs | SF | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | Roblox | San Mateo, CA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Geospatial Analytics & Mapping Intern](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) | Prosper Global | Remote in USA | Internship | SimplifyJobs | Bachelor's |
-| Dec 18 | [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Marketing Data Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false) | Barracuda Networks | Campbell, CA | Internship | SimplifyJobs | Bachelor's |
-| Dec 18 | [Mobile Applications Intern - Automated Diagnostics](https://www.tesla.com/careers/search/job/292512) | Tesla | Palo Alto, CA | Internship | SimplifyJobs | - |
-| Dec 18 | [Software Engineer Intern - Module Infrastructure, Terafab](https://www.tesla.com/careers/search/job/293401) | Tesla | Austin, TX | Internship | SimplifyJobs | Bachelor's |
-| Dec 18 | [Tech Internship - Office of Chief Trial Counsel](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155) | The State Bar of California | LA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Software Engineer Intern - Cell Data Engineering](https://www.tesla.com/careers/search/job/293227) | Tesla | Palo Alto, CA | Internship | SimplifyJobs | Bachelor's |
-| Dec 18 | [Video Algorithms & Media Systems Intern](https://explore.jobs.netflix.net/careers/job/790320138886) | Netflix | LA, Los Gatos, CA | Internship | SimplifyJobs | PhD |
-| Dec 18 | [Software Engineer Intern - Ground & Operations](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations) | Lux Aeterna | Denver, CO | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Electrical Engineer Intern](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) | Lux Aeterna | Denver, CO | Internship | SimplifyJobs | Bachelor's |
-| Dec 18 | [Internet Measurement Research Intern - Openconnect Edge & Traffic Control](https://explore.jobs.netflix.net/careers/job/790320171999) | Netflix | LA, Los Gatos, CA | Internship | SimplifyJobs | PhD |
-| Dec 18 | [Geospatial Digital Consulting Intern](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) | Arup | NYC | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [AI & Automation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD, Associate's |
-| Dec 18 | [Software Engineer Intern: Web Platform](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD, Associate's |
-| Dec 18 | [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD, Associate's |
-| Dec 18 | [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD, Associate's |
-| Dec 18 | [Software Engineer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD, Associate's |
-| Dec 18 | [Software Engineering: Ecommerce Platform Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Systems Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD, Associate's |
-| Dec 18 | [HR Data Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD, Associate's |
-| Dec 18 | [Customer Care Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD, Associate's |
-| Dec 18 | [AI Innovation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD, Associate's |
-| Dec 18 | [Junior Front-End Developer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD, Associate's |
-| Dec 18 | [E-commerce Data Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) | Corsair | Milpitas, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD, Associate's |
-| Dec 18 | [Embedded Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765) | Northrop Grumman | Buffalo, NY | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Software Digital Engineering Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805) | Northrop Grumman | Buffalo, NY | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Software Engineer Intern](https://apply.workable.com/infleqtion/j/C9C9A6A200/apply) | Infleqtion | Boulder, CO | Internship | SimplifyJobs | - |
-| Dec 18 | [Software Engineer Intern](https://apply.workable.com/infleqtion/j/762CA7A812/apply) | Infleqtion | Madison, WI | Internship | SimplifyJobs | - |
-| Dec 18 | [Embedded Systems Intern - Hardware Acceleration for QEC](https://apply.workable.com/infleqtion/j/588EF5FDD7/apply) | Infleqtion | Madison, WI, Chicago, IL, Louisville, CO | Internship | SimplifyJobs | Master's, PhD |
-| Dec 18 | [Embedded Systems Intern - Distributed Online Decoders](https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply) | Infleqtion | Madison, WI, Chicago, IL, Louisville, CO | Internship | SimplifyJobs | Master's, PhD |
-| Dec 18 | [Embedded Systems Intern - Time-Sensitive Networks](https://apply.workable.com/infleqtion/j/08C5925B21/apply) | Infleqtion | Madison, WI, Chicago, IL, Louisville, CO | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
-| Dec 18 | [QGG Intern](https://apply.workable.com/infleqtion/j/7AB448C2A1/apply) | Infleqtion | Louisville, KY | Internship | SimplifyJobs | - |
-| Dec 18 | [Hardware Electronics Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833) | Northrop Grumman | Buffalo, NY | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Project Support Intern](https://jobs.smartrecruiters.com/AECOM2/744000167898229) | AECOM | Austin, TX | Internship | SimplifyJobs | Bachelor's |
-| Dec 18 | [Digital IC Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) | Marvell | Santa Clara, CA | Internship | SimplifyJobs | Bachelor's |
-| Dec 18 | [Data Governance Intern](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699) | Continental Properties | Menomonee Falls, WI | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Software Engineer Intern - ERP](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) | Copart | Dallas, TX | Internship | SimplifyJobs | - |
-| Dec 18 | [Customer Service Intern](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=51631550-1015-420c-a009-8941f4f7761b) | Teknor Apex Company | Pawtucket, RI | Internship | SimplifyJobs | Bachelor's |
-| Dec 18 | [Partner Intelligence Intern](https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1) | Learfield | Dallas, TX | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Partner Intelligence Intern](https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680) | SIDEARM Sports | Dallas, TX | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Digital Technology Intern](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813) | Shell | Houston, TX | Internship | SimplifyJobs | Master's, PhD |
-| Dec 18 | [Senior Member of Technical Staff](https://jobs.jobvite.com/nutanix/job/odl5AfwX?nl=1&nl=1&fr=false) | Nutanix | Vancouver, BC, Canada | Software Engineering | SimplifyJobs | Bachelor's, Master's |
-| Dec 18 | [Data Annotation Analyst](https://jobs.ashbyhq.com/adaptivesecurity/257a3f53-f799-434c-a1c6-a8d9b7e2d480/application?embed=true) | Adaptive Security | NYC | Data/ML | SimplifyJobs | Bachelor's |
-| Dec 18 | [Data Analyst](https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst) | Good Apple | NYC | Data/ML | SimplifyJobs | Bachelor's |
-| Dec 18 | [AI Tutor – Maltese](https://job-boards.greenhouse.io/spacexglobal/jobs/8991346002) | SpaceX | Remote in UK | Data/ML | SimplifyJobs | - |
-| Dec 18 | [Developer Technology Engineer New Grad - AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) | NVIDIA | Salt Lake City, UT, Austin, TX, Redmond, WA +3 more | Data/ML | SimplifyJobs | Master's, PhD |
-| Dec 18 | [Quantum Software Engineer - Compiler & Control Systems](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) | Infleqtion | Chicago, IL | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 18 | [Research Scientist](https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017) | Computational Physics | Washington, DC | Data/ML | SimplifyJobs | Bachelor's |
-| Dec 18 | [Graduate ASIC Physical Design Engineer](https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002) | Optiver | London, UK, Amsterdam, Netherlands | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 18 | [Graduate Data Consultant - Early Careers - Data](https://apply.workable.com/grayce/j/0A70744259/apply) | Grayce | United Kingdom | Data/ML | SimplifyJobs | Bachelor's |
-| Dec 18 | [AI & Business Solutions Analyst](https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e) | Harwood International | Dallas, TX | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 18 | [FPGA Engineer - Consultant](https://jobs.smartrecruiters.com/TTP1/744000161462120) | TTP | Cambridge, UK | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 18 | [Electronic Catalog Technician](https://oreillyauto.wd1.myworkdayjobs.com/oreilly/job/Regional-Office-PHX/Electronic-Catalog-Technician_R214881) | O'Reilly Auto Parts | Phoenix, AZ | Data/ML | SimplifyJobs | Bachelor's, Associate's |
-| Dec 18 | [Summer IT Intern Job Details / Snohomish PUD](https://jobright.ai/jobs/info/6b1c980375a7562d0085d8f0?utm_campaign=1079&utm_source=git) | Snohomish County PUD | Everett, WA, United States · Hybrid | Internship | jobright-ai | - |
-| Dec 18 | [Computer Engineer Internship (Summer 2027)](https://jobright.ai/jobs/info/6b2085995db7d5b78193ccf6?utm_campaign=1079&utm_source=git) | Parsons Corporation | Huntsville, AL, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Research Intern](https://jobright.ai/jobs/info/6a7b24eab933773d16be5772?utm_campaign=1079&utm_source=git) | University of New Hampshire | Durham, NH, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Research Intern](https://jobright.ai/jobs/info/6a7c66badc3dff2d1c0c69bd?utm_campaign=1079&utm_source=git) | University of New Hampshire | Durham, NH, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Intern Bachelors Embedded Eng](https://jobright.ai/jobs/info/6aebbddf65311d97105bb8fc?utm_campaign=1079&utm_source=git) | Honeywell Aerospace | Kanata, ON, Canada · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Summer 2027 R&D Engineering Internship](https://jobright.ai/jobs/info/6b231343a6f00505d4e65be8?utm_campaign=1079&utm_source=git) | Synopsys Inc | Sunnyvale, CA, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Software Developer Intern (Coming Soon!)](https://jobright.ai/jobs/info/6b240d8579cb96bfd8befba9?utm_campaign=1079&utm_source=git) | Nuclear Promise X | Ontario, Canada · Hybrid | Internship | jobright-ai | - |
-| Dec 18 | [Cleared Software Engineer Intern - Summer 2027](https://jobright.ai/jobs/info/6b1b0761b24cbc6d6832bbc2?utm_campaign=1079&utm_source=git) | CACI International Inc | Denver, CO, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [WEB DEVELOPMENT WINTER/SPRING INTERNSHIP, NO SOFTWARE DEVELOPMENT CONTENT](https://jobright.ai/jobs/info/6aecb63c3a3fa7f03ea88621?utm_campaign=1079&utm_source=git) | ArtsQuest | Bethlehem, PA, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Software Engineer Intern (AML-Engine-Orchestration) - 2027 Start](https://jobright.ai/jobs/info/6b250de4b389ac6326abebf7?utm_campaign=1079&utm_source=git) | ByteDance | Seattle, WA, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Cloud Acceleration Research Intern (DPU & AI Infra) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b250dde6b78cb6383702fe8?utm_campaign=1079&utm_source=git) | ByteDance | Seattle, WA, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Application Engineering Intern](https://jobright.ai/jobs/info/6b24344e79cb96bfd8bf14b4?utm_campaign=1079&utm_source=git) | WEG Electric Corp. (USA) | Duluth, GA, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Software QA Test Engineer Intern - Spring 2027](https://jobright.ai/jobs/info/6a7a7e58a26ccc369f83e88e?utm_campaign=1079&utm_source=git) | Medpace | Cincinnati, OH, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Software Development Co-Op - Spring 2027](https://jobright.ai/jobs/info/6a7a7e3bb17cba5690367550?utm_campaign=1079&utm_source=git) | Medpace | Cincinnati, OH, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Software Engineering Intern: Web Platform](https://jobright.ai/jobs/info/6b24ef8b9fd720ee2277afac?utm_campaign=1079&utm_source=git) | Corsair | Milpitas, CA, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Jr. Front-End Developer Intern](https://jobright.ai/jobs/info/6b24f0ade8ca036cd78ea093?utm_campaign=1079&utm_source=git) | Corsair | Milpitas, CA, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Software Engineering Intern](https://jobright.ai/jobs/info/6b24ef82e7d9e251c4d7d01f?utm_campaign=1079&utm_source=git) | Corsair | Milpitas, CA, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Software Engineering: eCommerce Platform Intern](https://jobright.ai/jobs/info/6b24efa18adab3bec5606b8b?utm_campaign=1079&utm_source=git) | Corsair | Milpitas, CA, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Software Development Intern](https://jobright.ai/jobs/info/6a9741d1b22f636c81416fea?utm_campaign=1079&utm_source=git) | Clearwater Analytics | Chicago, IL, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Software Development Intern](https://jobright.ai/jobs/info/6a9741ccb22f636c81416fe5?utm_campaign=1079&utm_source=git) | Clearwater Analytics | Boise, ID, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Intern - Software Engineering Job Details / Ascend Learning, LLC](https://jobright.ai/jobs/info/6ad7623267bec1d0d9c74cbd?utm_campaign=1079&utm_source=git) | Ascend Learning | Leawood, KS, United States · Hybrid | Internship | jobright-ai | - |
-| Dec 18 | [Quality Assurance Analyst - Co-op/Internship](https://jobright.ai/jobs/info/6a534fdf8576ec69c014f5b1?utm_campaign=1079&utm_source=git) | AMEND Consulting | Cincinnati, OH, United States · On Site | Internship | jobright-ai | - |
-| Dec 18 | [Ads Solutions Engineer, gTech Agency and Partner Engineering](https://jobright.ai/jobs/info/6b25439b14df4cb6e63c2f33?utm_campaign=Software%20Engineering&utm_source=1103) | Google | Chicago, IL, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 18 | [Associate, Full-Stack Engineer](https://jobright.ai/jobs/info/6b253b0d14df4cb6e63c2cc0?utm_campaign=Software%20Engineering&utm_source=1103) | BNY | New York, NY, United States · On Site | Software Engineering | jobright-ai | - |
-| … | *+5250 more — use [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/) to browse all* | | | | | |
+| Dec 19 | [Empirical Research Intern](https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true) | Redwood Research | Berkeley, CA | Internship | SimplifyJobs | - |
+| Dec 19 | [R&D Information Operations Intern - Research Informatics](https://www.revmed.com/careers-list/?gh_jid=8238215003) | Revolution Medicines | Redwood City, CA | Internship | SimplifyJobs | - |
+| Dec 19 | [Software Engineer Intern](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) | Uber | Seattle, WA, SF, Sunnyvale, CA | Internship | SimplifyJobs | - |
+| Dec 19 | [Data Engineer Intern - Fleet Data, Self-Driving](https://www.tesla.com/careers/search/job/293527) | Tesla | Palo Alto, CA | Internship | SimplifyJobs | Bachelor's |
+| Dec 19 | [Systems Software Engineer](https://jobs.apple.com/en-us/details/200700499) | Apple | San Diego, CA | Software Engineering | SimplifyJobs | Bachelor's |
+| Dec 19 | [Product Manager-in-Training](https://jobs.ashbyhq.com/jerry.ai/eaab1f82-ac20-4178-9ff4-f69f0d65aadd/application?embed=true) | Jerry | Palo Alto, CA | Software Engineering | SimplifyJobs | Bachelor's |
+| Dec 19 | [Market Risk Time Series Analytics Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076) | JP Morgan Chase | Jersey City, NJ | Software Engineering | SimplifyJobs | Bachelor's, Master's |
+| Dec 19 | [Public Finance Analyst - Digital Products](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818458) | JP Morgan Chase | SF | Software Engineering | SimplifyJobs | Bachelor's |
+| Dec 19 | [AI Engineer Associate](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) | General Dynamics Information Technology | Falls Church, VA | Data/ML | SimplifyJobs | Bachelor's |
+| Dec 19 | [Intern - Firmware Engineer, Undergraduate Job Details / Advanced Energy Industries, Inc](https://jobright.ai/jobs/info/6b1ac2885eb9f35750a971d6?utm_campaign=1079&utm_source=git) | Advanced Energy | Eden Prairie, MN, United States · On Site | Internship | jobright-ai | - |
+| Dec 19 | [ASIC EDA Infrastructure Engineer Intern](https://jobright.ai/jobs/info/6aeb900365311d97105b9d3c?utm_campaign=1079&utm_source=git) | Meta | Sunnyvale, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 19 | [Physical Systems & AI Spring Intern (Austin)](https://jobright.ai/jobs/info/6b26701c8c05d77f41269a5f?utm_campaign=1079&utm_source=git) | Exowatt | Austin, TX, United States · On Site | Internship | jobright-ai | - |
+| Dec 19 | [Software Engineer, Intern](https://jobright.ai/jobs/info/6aeceeb2ab48a7079381fe01?utm_campaign=1079&utm_source=git) | Nooks | San Francisco, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 19 | [FY27 Intern - PAL Firmware Development Internship - Canada (16 months)](https://jobright.ai/jobs/info/6ab4301155e9168cf5ea4e4a?utm_campaign=1079&utm_source=git) | Qualcomm | Markham, ON, Canada · On Site | Internship | jobright-ai | - |
+| Dec 19 | [Full Stack Software Engineering Intern – Summer 2027](https://jobright.ai/jobs/info/6b12703e16fb26a9adf311f6?utm_campaign=1079&utm_source=git) | Hidden Level | Syracuse, NY, United States · On Site | Internship | jobright-ai | - |
+| Dec 19 | [Intern, Software Engineering (12-month) - Burlington, ON](https://jobright.ai/jobs/info/6b25b0e214df4cb6e63c6725?utm_campaign=1079&utm_source=git) | Eaton | Burlington, ON, Canada · On Site | Internship | jobright-ai | - |
+| Dec 19 | [Programmer Analyst Intern, Summer 2027](https://jobright.ai/jobs/info/6a98478d11f73b6462c8d988?utm_campaign=1079&utm_source=git) | Daikin Comfort | Waller, TX, United States · On Site | Internship | jobright-ai | - |
+| Dec 19 | [Software Engineering Intern (PhD)](https://jobright.ai/jobs/info/6b25d52314df4cb6e63c79fa?utm_campaign=1079&utm_source=git) | Uber | San Francisco, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 19 | [Software Engineering Intern - Connected Systems (May - December 2027)](https://jobright.ai/jobs/info/6ada8d65950ef68d51858c58?utm_campaign=1079&utm_source=git) | Rivian and Volkswagen Group Technologies | Vancouver, BC, Canada · Hybrid | Internship | jobright-ai | - |
+| Dec 19 | [Software Engineering Intern - Vehicle Controls (May - December 2027)](https://jobright.ai/jobs/info/6ada8c494c3adc437cece34a?utm_campaign=1079&utm_source=git) | Rivian and Volkswagen Group Technologies | Vancouver, BC, Canada · Hybrid | Internship | jobright-ai | - |
+| Dec 19 | [Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027)](https://jobright.ai/jobs/info/6ab6cff3ba1c25652c61014a?utm_campaign=1079&utm_source=git) | Rivian and Volkswagen Group Technologies | Champaign, IL, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 19 | [Software Engineering Intern - Vehicle Controls (Summer 2027)](https://jobright.ai/jobs/info/6ada8d64950ef68d51858c55?utm_campaign=1079&utm_source=git) | Rivian and Volkswagen Group Technologies | Palo Alto, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 19 | [Software Engineering Intern - Embedded Platforms (Summer 2027)](https://jobright.ai/jobs/info/6ada8d65e4b94611ab85dcfe?utm_campaign=1079&utm_source=git) | Rivian and Volkswagen Group Technologies | Palo Alto, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 19 | [Intern - Application Developer](https://jobright.ai/jobs/info/6aedfba7caf8e660b87d90e3?utm_campaign=1079&utm_source=git) | MedPro Group | Fort Wayne, IN, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 19 | [Infrastructure Intern](https://jobright.ai/jobs/info/6aa9c501eff87f571fc9b651?utm_campaign=1079&utm_source=git) | LCS | Des Moines, IA, United States · On Site | Internship | jobright-ai | - |
+| Dec 19 | [Software Engineer - Graduate (CIS) - 2027 Start](https://jobright.ai/jobs/info/6b26433e14df4cb6e63c8dc2?utm_campaign=1079&utm_source=git) | ByteDance | San Jose, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 19 | [Cloud ERP Implementation Intern](https://jobright.ai/jobs/info/6a99db968a8b765bc55f5f3e?utm_campaign=1079&utm_source=git) | Impact Advisors | United States · Remote | Internship | jobright-ai | - |
+| Dec 19 | [Associate Engineer, Applications / 1768](https://jobright.ai/jobs/info/6ad57e66810010ec72f606a9?utm_campaign=Software%20Engineering&utm_source=1103) | SiTime | Ottawa, ON, Canada · On Site | Software Engineering | jobright-ai | - |
+| Dec 19 | [Junior Full Stack Developer](https://jobright.ai/jobs/info/6aed2089465e3d2371384b0d?utm_campaign=Software%20Engineering&utm_source=1103) | CGI | Ottawa, ON, Canada · Remote | Full Stack | jobright-ai | - |
+| Dec 19 | [Software Engineer](https://jobright.ai/jobs/info/6b2678fa6b78cb6383709e12?utm_campaign=Software%20Engineering&utm_source=1103) | NYC Department of Health and Mental Hygiene | Manhattan, NY, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 19 | [New Grad Software Engineer](https://jobright.ai/jobs/info/6ab296748254c44790e55d39?utm_campaign=Software%20Engineering&utm_source=1103) | Authentic | New York, NY, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 19 | [Software Engineering Full Time Employee - Recent Grad 2027](https://jobright.ai/jobs/info/6a95fac04c22023a079373ee?utm_campaign=Software%20Engineering&utm_source=1103) | Honeywell Aerospace | United States · Remote | Software Engineering | jobright-ai | - |
+| Dec 19 | [Software Engineering Full Time Employee - Recent Grad 2027 (U.S. Person Required)](https://jobright.ai/jobs/info/6a95fac09fcec54423730908?utm_campaign=Software%20Engineering&utm_source=1103) | Honeywell Aerospace | United States · Remote | Software Engineering | jobright-ai | - |
+| Dec 19 | [Fullstack Software Engineer](https://jobright.ai/jobs/info/6aecc40dab48a7079381e219?utm_campaign=Software%20Engineering&utm_source=1103) | Scowtt | Seattle · On Site | Full Stack | jobright-ai | - |
+| Dec 19 | [Software Engineer, Application Security (all levels)](https://jobright.ai/jobs/info/6b00be8f0f536e0ba7276dbf?utm_campaign=Software%20Engineering&utm_source=1103) | Render | San Francisco, CA, United States · Remote | Software Engineering | jobright-ai | - |
+| Dec 19 | [Junior Software Developer](https://jobright.ai/jobs/info/6b25b90714df4cb6e63c6f02?utm_campaign=Software%20Engineering&utm_source=1103) | Leidos | Washington, DC, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 19 | [Software Engineer I (New Grad) - Consumer Experience](https://jobright.ai/jobs/info/6aecc39ca9ea762a04091c26?utm_campaign=Software%20Engineering&utm_source=1103) | StubHub | New York, NY, United States · Hybrid | Software Engineering | jobright-ai | - |
+| Dec 19 | [Test Engineer](https://jobright.ai/jobs/info/6b26511eb389ac6326ac5461?utm_campaign=Software%20Engineering&utm_source=1103) | Booz Allen Hamilton | Annapolis Junction, MD, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 19 | [Embedded Software Engineer](https://jobright.ai/jobs/info/6aff68c1b47661ae4a62c6a0?utm_campaign=Software%20Engineering&utm_source=1103) | Applied Engineering, Inc. | West Bend, WI, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 19 | [Salesforce Developer](https://jobright.ai/jobs/info/6b263abfb389ac6326ac529d?utm_campaign=Software%20Engineering&utm_source=1103) | Netrolynx AI | United Kingdom · Remote | Software Engineering | jobright-ai | - |
+| Dec 19 | [Data Collection Technician](https://jobright.ai/jobs/info/6a51c29cbf63b66c7997c44e?utm_campaign=Data%20Analysis&utm_source=1103) | Tacit | San Francisco, CA, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b030aa5f4f339a8f62b3a51?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Cedarville, OH, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b030aaf5cc15ec1b42bfa93?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Reesville, OH, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b0f049bee8438c63c01792d?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Appleton, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b0f045db92357529f91fde2?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Waupaca, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b030ab85cc15ec1b42bfaab?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Perry, MI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6aee3902bd2f33eea72d9bda?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Yellow Springs, OH, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b1d76b62e69ff207dfbda58?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Osgood, IN, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b030ab34e3d6ecd7d5e433c?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Mason, MI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b1d76b690b92e4d0cd59895?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Oldenburg, Indiana, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b030aa4f4f339a8f62b3a50?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Clarksville, OH, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b0f048bb92357529f91fe67?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Pickett, Wisconsin, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b2470b54f423626a864f3b1?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Bassett, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b1d76b58765b02ed79b962b?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Milan, Indiana, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b0f04d6b92357529f91ffbe?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Bear Creek, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b030aa5f8aac3fb5bbe3b65?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Potterville, MI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6af982e49501ee962015ea71?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Milford, MI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b030aa5f8aac3fb5bbe3b67?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | East Lansing, MI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b2470a9155d4348d2e2efba?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Salem, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b2470ace1324869ae9fff0a?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | East Troy, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b0f046eee8438c63c017895?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Fremont, Wisconsin, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b030ab14e3d6ecd7d5e4335?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Midland, OH, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b2470d179cb96bfd8bf338b?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Spring Grove, IL, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b0f04a47e6652edfa94dcf2?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Oshkosh, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6af982e85c0a9086f3614e04?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Royal Oak, MI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b0f04918da39f9dd1b94fef?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Weyauwega, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b1b18368a4d453428affa0d?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Queen Creek, AZ, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b0f04ae8da39f9dd1b95052?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | New London, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b2470ade1324869ae9fff0b?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Big Bend, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b2470aad32cd76f641e8c5f?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Waterford, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b030aadc35a3d9ff8f48bfb?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Eaton Rapids, MI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6af982e0f015f35e7418d7aa?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Commerce Township, MI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b1d76ce5ce7b69084d9fe9a?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Batesville, IN, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b030ab15cc15ec1b42bfa96?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Fayetteville, Ohio, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b1d76b62e69ff207dfbda57?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Sunman, IN, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b030aa4f8aac3fb5bbe3b63?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Portland, MI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b0f04a2b92357529f91fef5?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Poy Sippi, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b1d76b690b92e4d0cd59894?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Versailles, IN, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6b2470b5155d4348d2e2efc4?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Burlington, WI, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 19 | [Retail Data Collector](https://jobright.ai/jobs/info/6aee391bcaf8e660b87dd408?utm_campaign=Data%20Analysis&utm_source=1103) | The Retail Odyssey Company | Casstown, OH, United States · On Site | Data/ML | jobright-ai | - |
+| … | *+5290 more — use [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/) to browse all* | | | | | |
 
 </details>
 
@@ -196,9 +196,9 @@ Tracked source repositories (auto-updated each scrape). Inactive repos are archi
 
 **Active**
 
-- [New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) — last activity `2026-12-18`
-- [Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships) — last activity `2026-12-18`
-- [Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) — last activity `2026-12-18`
+- [New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) — last activity `2026-12-19`
+- [Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships) — last activity `2026-12-19`
+- [Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) — last activity `2026-12-19`
 
 <details>
 <summary>Archived (1)</summary>
@@ -211,10 +211,10 @@ Tracked source repositories (auto-updated each scrape). Inactive repos are archi
 
 **Active**
 
-- [2026-Data-Analysis-Internship](https://github.com/jobright-ai/2026-Data-Analysis-Internship) — last activity `2026-12-18`
-- [2026-Data-Analysis-New-Grad](https://github.com/jobright-ai/2026-Data-Analysis-New-Grad) — last activity `2026-12-18`
-- [2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) — last activity `2026-12-18`
-- [2026-Software-Engineer-New-Grad](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) — last activity `2026-12-18`
+- [2026-Data-Analysis-Internship](https://github.com/jobright-ai/2026-Data-Analysis-Internship) — last activity `2026-12-19`
+- [2026-Data-Analysis-New-Grad](https://github.com/jobright-ai/2026-Data-Analysis-New-Grad) — last activity `2026-12-19`
+- [2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) — last activity `2026-12-19`
+- [2026-Software-Engineer-New-Grad](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) — last activity `2026-12-19`
 - [Daily-H1B-Jobs-In-Tech](https://github.com/jobright-ai/Daily-H1B-Jobs-In-Tech) — last activity `2026-05-06`
 
 
