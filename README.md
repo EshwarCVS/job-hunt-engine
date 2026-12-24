@@ -5,8 +5,8 @@ Your open-source job board for tech roles — internships, new grad, and experie
 **Website (sort & filter):** https://eshwarcvs.github.io/job-hunt-engine/
 
 <p>
-  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=last%20updated&message=2026-12-23&color=0A66C2" alt="Last updated" /></a>
-  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=jobs%20this%20month&message=5176&color=2ea44f" alt="Job count" /></a>
+  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=last%20updated&message=2026-12-24&color=0A66C2" alt="Last updated" /></a>
+  <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=jobs%20this%20month&message=5001&color=2ea44f" alt="Job count" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/static/v1?label=license&message=MIT&color=informational" alt="License" /></a>
   <a href="https://eshwarcvs.github.io/job-hunt-engine/"><img src="https://img.shields.io/static/v1?label=website&message=GitHub%20Pages&color=222" alt="Website" /></a>
   <img src="https://img.shields.io/static/v1?label=sources&message=Simplify%20%C2%B7%20jobright%20%C2%B7%20LinkedIn%20%C2%B7%20Community&color=6f42c1" alt="Sources" />
@@ -41,95 +41,95 @@ This project stays useful when the community helps. We especially need:
 
 ## December 2026 Jobs
 
-> **5176** active listings · newest first · previous month: _no prior archive yet_ ·
+> **5001** active listings · newest first · previous month: _no prior archive yet_ ·
 > full list with **sort & filter**: [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/)
 
 <details open>
-<summary><strong>Job listings</strong> (click to collapse / expand) — preview of 80 / 5176</summary>
+<summary><strong>Job listings</strong> (click to collapse / expand) — preview of 80 / 5001</summary>
 
 | Date | Role | Company | Location / Type | Category | Source | Info |
 |------|------|---------|-----------------|----------|--------|------|
-| Dec 23 | [Summer Intern - Analytics](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | Chubb | Markham, ON, Canada | Internship | SimplifyJobs | - |
-| Dec 23 | [Electronics Design Engineer Intern](http://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48/application?embed=true) | Heron Power | Scotts Valley, CA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 23 | [Electronics Design Engineer Intern](http://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1/application?embed=true) | Heron Power | Scotts Valley, CA | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 23 | [Agricultural Data Solutions Intern](https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors) | Government of Nova Scotia | Bible Hill, NS, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 23 | [Product Engineer Intern](https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true) | Nowadays | SF | Internship | SimplifyJobs | - |
-| Dec 23 | [High Speed Serdes Design Validation PEY Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102) | Intel | Toronto, ON, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 23 | [Research Intern](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true) | HCompany | London, UK | Internship | SimplifyJobs | PhD |
-| Dec 23 | [Research Intern - PhD, Reinforcement Learning Team](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f/application?embed=true) | HCompany | London, UK | Internship | SimplifyJobs | - |
-| Dec 23 | [Information Technology/Data Analytics Co-op Intern](https://careers.honda.com/us/en/job/13758) | Honda | Alpharetta, GA, Marysville, OH, Alabama | Internship | SimplifyJobs | Bachelor's, Master's |
-| Dec 23 | [Flight Software Engineer Intern](https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply) | Kepler Communications | Toronto, ON, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 23 | [Software Engineer Intern](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) | SPS Commerce | Minneapolis, MN | Internship | SimplifyJobs | Bachelor's |
-| Dec 23 | [Product Management Intern](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | INNIO | Waukesha, WI | Internship | SimplifyJobs | Bachelor's |
-| Dec 23 | [Applied AI Engineer Intern](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) | QuEra Computing | Boston, MA | Internship | SimplifyJobs | - |
-| Dec 23 | [Configuration Control/Data Management Co-op - Spring & Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005) | CACI | Danbury, CT | Internship | SimplifyJobs | Bachelor's |
-| Dec 23 | [Data Engineering Intern](https://jobs.smartrecruiters.com/techo-bloc/744000168741929) | Techo-Bloc | Saint-Hubert, Longueuil, QC, Canada | Internship | SimplifyJobs | Bachelor's |
-| Dec 23 | [Graduate Software Developer - IT Services](https://jobs.ashbyhq.com/sophos/9cda058b-8b04-4214-b2f8-a38794985b64/application?embed=true) | Sophos | Remote in UK | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 23 | [IT Data Engineer 1 - AI/LLM](https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors) | Aflac | Remote in USA, United States | Data/ML | SimplifyJobs | Bachelor's |
-| Dec 23 | [Junior Applied AI Engineer](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/Junior-Applied-AI-Engineer_JR10264) | Frontier Economics | London, UK | Data/ML | SimplifyJobs | Bachelor's |
-| Dec 23 | [Graduate Software Engineer](https://apply.workable.com/grayce/j/2C18AA5625/apply) | Grayce | Bridgend, UK | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 23 | [Software Engineer 2](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2) | Walmart | Bentonville, AR | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 23 | [Entry CNO Analyst/Programmer](https://jobs.jobvite.com/cyberbatinc/job/oC6lAfwn?nl=1&nl=1&fr=false) | Cyber B.A.T. | Maryland | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 23 | [CAC2S Integration Technician](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620267) | SAIC | Hanahan, SC, North Charleston, SC | Software Engineering | SimplifyJobs | - |
-| Dec 23 | [Mechatronics Test Engineer](https://careers.honda.com/us/en/job/13419) | Honda | Haw River, NC | Software Engineering | SimplifyJobs | Bachelor's |
-| Dec 23 | [Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering](https://starbucks.eightfold.ai/careers/job/481082499488) | Starbucks | Seattle, WA | Full Stack | SimplifyJobs | Bachelor's |
-| Dec 23 | [Associate Test Engineer 2](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Engr--Assoc-Test-2_2644481) | KLA | Milpitas, CA | Software Engineering | SimplifyJobs | Bachelor's, Associate's |
-| Dec 23 | [Data Analytics Associate](https://careers.chobani.com/job/New-York-Data-Analytics-Associate-NY-10001/1460995500/?ats=successfactors) | Chobani | NYC | Data/ML | SimplifyJobs | Bachelor's |
-| Dec 23 | [IT Data Engineer 1](https://cdcn.avature.net/careers/JobDetail/10148) | Consumer Direct Care Network | Remote in USA | Data/ML | SimplifyJobs | Bachelor's |
-| Dec 23 | [Assistant Software Engineer - Data Systems](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1) | Argonne National Laboratory | Lemont, IL | Software Engineering | SimplifyJobs | Bachelor's, Master's |
-| Dec 23 | [Implementation Software Engineering - Intern](https://jobright.ai/jobs/info/6b2bd6773e6a59afa76c9858?utm_campaign=1079&utm_source=git) | Paylocity | Pittsford, NY, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Software Engineer Intern (Summer 2027)](https://jobright.ai/jobs/info/6b07ed02879b90d6107834fb?utm_campaign=1079&utm_source=git) | ENFOS | Durham, NC, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Mobile Software Engineer Intern - Summer 2027](https://jobright.ai/jobs/info/6ad7d7163dc655658d8f0baa?utm_campaign=1079&utm_source=git) | Skydio | San Mateo, CA, United States · Hybrid | Internship | jobright-ai | - |
-| Dec 23 | [Intern, Software Engineering](https://jobright.ai/jobs/info/6ad6849754bbabbab06f92ab?utm_campaign=1079&utm_source=git) | Braze | New York, NY, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Software Engineer Intern, Infrastructure](https://jobright.ai/jobs/info/6a07b5bd939a5f01db952f55?utm_campaign=1079&utm_source=git) | Neuralink | Fremont, California, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Software Engineer Intern, Infrastructure](https://jobright.ai/jobs/info/6a53e6bd8ef95364ead93c63?utm_campaign=1079&utm_source=git) | Neuralink | South San Francisco, California, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Implementation Software Engineering - Intern](https://jobright.ai/jobs/info/6b05e978460ce5352ae3c84e?utm_campaign=1079&utm_source=git) | Paylocity | Schaumburg, IL, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Summer intern, Index Design](https://jobright.ai/jobs/info/6b0f1b1fb92357529f920f95?utm_campaign=1079&utm_source=git) | S&P Global | Dallas, TX, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Software Engineering Test Intern (Summer 2027)](https://jobright.ai/jobs/info/6ab920e53a2ec87116e28359?utm_campaign=1079&utm_source=git) | Vertiv | Delaware, OH, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Embedded Software Engineer Intern, Implant Embedded Systems](https://jobright.ai/jobs/info/6a3ebf1cce7cce40b3421996?utm_campaign=1079&utm_source=git) | Neuralink | Austin, Texas, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Software Engineer Intern (2027 Summer U.S.)](https://jobright.ai/jobs/info/6b0f2492e67c242f7793e864?utm_campaign=1079&utm_source=git) | Moloco | Menlo Park, CA, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)](https://jobright.ai/jobs/info/6b0e12f7f91499900ee5c016?utm_campaign=1079&utm_source=git) | Qualcomm | Markham, ON, Canada · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Application Developer Intern - Summer 2027](https://jobright.ai/jobs/info/6b2193231622c669628fc23d?utm_campaign=1079&utm_source=git) | CACI International Inc | King George, VA, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Engineering Intern](https://jobright.ai/jobs/info/6b0f75045f38f8f66eaa1000?utm_campaign=1079&utm_source=git) | Waites | Huntsville, AL, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Software Engineering Intern (2027)](https://jobright.ai/jobs/info/6acd0d11002e496d4bef03f5?utm_campaign=1079&utm_source=git) | Databricks | Bellevue, WA, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [HPC Benchmarking Intern](https://jobright.ai/jobs/info/6b0f42e3e67c242f77940152?utm_campaign=1079&utm_source=git) | Simons Foundation | New York, NY, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Software Engineer - Graduate (CIS) - 2027 Start](https://jobright.ai/jobs/info/6b26433e14df4cb6e63c8dc2?utm_campaign=1079&utm_source=git) | ByteDance | San Jose, CA, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Information Technology Intern](https://jobright.ai/jobs/info/6aba9c50be5f1e9325116615?utm_campaign=1079&utm_source=git) | Concordia Plan Services | St. Louis, MO, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Software Engineer Intern - Summer 2027](https://jobright.ai/jobs/info/6ad695de950ef68d5183b772?utm_campaign=1079&utm_source=git) | Netflix | Los Gatos, CA, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [DevOps / Infrastructure Engineer](https://jobright.ai/jobs/info/6b2b97608933287d37334da1?utm_campaign=1079&utm_source=git) | TAIRC | Indiana, United States · Remote | Internship | jobright-ai | - |
-| Dec 23 | [Summer 2027 Intern - Software Engineering](https://jobright.ai/jobs/info/6b232a50d650a1260a42b3bf?utm_campaign=1079&utm_source=git) | WD | San Jose, CA, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [2027 Intern - Software Engineer](https://jobright.ai/jobs/info/6aac52253d96632d741aa73c?utm_campaign=1079&utm_source=git) | Adobe | San Jose, CA, United States · Hybrid | Internship | jobright-ai | - |
-| Dec 23 | [2027 Intern - Software Engineer](https://jobright.ai/jobs/info/6a99bd37ad752e2ad55018ea?utm_campaign=1079&utm_source=git) | Adobe | San Jose, CA, United States · Hybrid | Internship | jobright-ai | - |
-| Dec 23 | [2027 Intern - Applied and Research Scientist/Engineer](https://jobright.ai/jobs/info/6ac3f148d9621c5b2839ebb2?utm_campaign=1079&utm_source=git) | Adobe | San Jose, CA, United States · Hybrid | Internship | jobright-ai | - |
-| Dec 23 | [Researcher Intern](https://jobright.ai/jobs/info/6b2b72f6321a72e70ffb45bf?utm_campaign=1079&utm_source=git) | Tencent | Palo Alto, CA, United States · On Site | Internship | jobright-ai | - |
-| Dec 23 | [Full Stack Engineer, Business Systems](https://jobright.ai/jobs/info/6af399394ac248020e8d2c24?utm_campaign=Software%20Engineering&utm_source=1103) | Verkada | San Mateo, CA, United States · On Site | Full Stack | jobright-ai | - |
-| Dec 23 | [FAST Labs Software Engineer - Early Career Levels - Secret](https://jobright.ai/jobs/info/6b1b168ccff1146cbfb49a4f?utm_campaign=Software%20Engineering&utm_source=1103) | BAE Systems | Merrimack, NH, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [Software Development Engineer, AWS Data Services, Early Career - 2027 (US)](https://jobright.ai/jobs/info/6b2af547fa9450e2fd07d6ab?utm_campaign=Software%20Engineering&utm_source=1103) | Amazon | Boston, MA, United States · On Site | Data/ML | jobright-ai | - |
-| Dec 23 | [Software Developer (Python, Java)](https://jobright.ai/jobs/info/6b2bc0eda09435ffa576deb6?utm_campaign=Software%20Engineering&utm_source=1103) | Torentify | United States · Remote | Software Engineering | jobright-ai | - |
-| Dec 23 | [Software Engineer (Full Scope Polygraph)](https://jobright.ai/jobs/info/6ad6341ce4b94611ab83bdfe?utm_campaign=Software%20Engineering&utm_source=1103) | Modern Technology Solutions, Inc. (MTSI) | Annapolis Junction, MD, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [SWE 1 Mobile Developer (Native iOS)](https://jobright.ai/jobs/info/6b0f3115f9455b0083abfa49?utm_campaign=Software%20Engineering&utm_source=1103) | Intuit | Mountain View, CA, United States · Hybrid | Mobile | jobright-ai | - |
-| Dec 23 | [Developer](https://jobright.ai/jobs/info/6af2ed9e7666e3c5fb716164?utm_campaign=Software%20Engineering&utm_source=1103) | ION | Jersey City, NJ, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [Junior Software Development Engineer in Test (SDET)](https://jobright.ai/jobs/info/6b185621125a56f8b6ca2309?utm_campaign=Software%20Engineering&utm_source=1103) | Topstep | United States · Remote | Software Engineering | jobright-ai | - |
-| Dec 23 | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobright.ai/jobs/info/6b2ad71c82ee6486b0b53c9a?utm_campaign=Software%20Engineering&utm_source=1103) | Shield | San Diego, CA, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [Top Secret Jr Business Analyst/Tester](https://jobright.ai/jobs/info/6b006f3689d8ca1e84956003?utm_campaign=Software%20Engineering&utm_source=1103) | Bart & Associates, Inc. | Washington, DC, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [Firmware Engineer - Platform & Board Management](https://jobright.ai/jobs/info/6a8e85edc137ff2317e693ee?utm_campaign=Software%20Engineering&utm_source=1103) | MatX | Mountain View, CA, United States · Remote | DevOps/Infra | jobright-ai | - |
-| Dec 23 | [Software Engineer (New Grad Summer 2027)](https://jobright.ai/jobs/info/6a8637c2d34f700f87fc1241?utm_campaign=Software%20Engineering&utm_source=1103) | Freeform | Los Angeles, CA, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [2027 University Graduate - Software Engineer](https://jobright.ai/jobs/info/6ab56a72d85922de20ce0eba?utm_campaign=Software%20Engineering&utm_source=1103) | Adobe | San Jose, CA, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [Software Engineer TS/SCI Polygraph](https://jobright.ai/jobs/info/6a513236ae4052672fe97b17?utm_campaign=Software%20Engineering&utm_source=1103) | Leidos | Annapolis Junction, MD, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [Software Engineer](https://jobright.ai/jobs/info/6b20c74722255db1d5b2cb56?utm_campaign=Software%20Engineering&utm_source=1103) | Leidos | Orlando, FL, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [Software Engineer TS/SCI Polygraph](https://jobright.ai/jobs/info/6a52eaade726ec56126a506f?utm_campaign=Software%20Engineering&utm_source=1103) | Leidos | Annapolis Junction, MD, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [Software Engineer – Full Stack Developer](https://jobright.ai/jobs/info/6a96fc5cf5337b2cf731f131?utm_campaign=Software%20Engineering&utm_source=1103) | Texas Instruments | Toronto, ON, Canada · On Site | Full Stack | jobright-ai | - |
-| Dec 23 | [Software Engineer Graduate (Infrastructure Distributed Storage) - 2027 Start](https://jobright.ai/jobs/info/6b112b54a82eed946e877357?utm_campaign=Software%20Engineering&utm_source=1103) | ByteDance | San Jose, CA, United States · On Site | DevOps/Infra | jobright-ai | - |
-| Dec 23 | [Software Engineer I (Req 1330)](https://jobright.ai/jobs/info/6b185420125a56f8b6ca219b?utm_campaign=Software%20Engineering&utm_source=1103) | Pathward | Sioux Falls, SD, United States · Remote | Software Engineering | jobright-ai | - |
-| Dec 23 | [Software Engineer](https://jobright.ai/jobs/info/6b2b90668933287d37334ca7?utm_campaign=Software%20Engineering&utm_source=1103) | Synergy ECP | Annapolis Junction, MD, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [Business Technology Solutions Associate](https://jobright.ai/jobs/info/6ab326ac78c69ff506c427e3?utm_campaign=Software%20Engineering&utm_source=1103) | ZS | South San Francisco, CA, United States · Hybrid | Software Engineering | jobright-ai | - |
-| Dec 23 | [Assoc Digital Operations Specialist - eShop](https://jobright.ai/jobs/info/6af2177762fb9f5fcd89391d?utm_campaign=Software%20Engineering&utm_source=1103) | Nintendo | Redmond, WA, United States · Hybrid | Software Engineering | jobright-ai | - |
-| Dec 23 | [Graduate Software Engineer](https://jobright.ai/jobs/info/6b2bab4ea09435ffa576db68?utm_campaign=Software%20Engineering&utm_source=1103) | Keen AI | Birmingham, England, United Kingdom · Hybrid | Software Engineering | jobright-ai | - |
-| Dec 23 | [Software Development Engineer](https://jobright.ai/jobs/info/6b2b878ec59bb841665f8669?utm_campaign=Software%20Engineering&utm_source=1103) | Government of Canada | Varennes, Quebec, Canada · Hybrid | Software Engineering | jobright-ai | - |
-| Dec 23 | [Software Engineer I  (entry level)](https://jobright.ai/jobs/info/6b2b83e5c59bb841665f85fe?utm_campaign=Software%20Engineering&utm_source=1103) | Identity Digital Inc. | Bellevue, WA, United States · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [Software Engineer I  (entry level)](https://jobright.ai/jobs/info/6b2b83e1a09435ffa576d3be?utm_campaign=Software%20Engineering&utm_source=1103) | Identity Digital Inc. | Toronto, ON, Canada · On Site | Software Engineering | jobright-ai | - |
-| Dec 23 | [Business Data Analyst I](https://jobright.ai/jobs/info/6b2bccd77906d2159fe46931?utm_campaign=Data%20Analysis&utm_source=1103) | DHL Supply Chain | Atlanta, GA, United States · On Site | Data/ML | jobright-ai | - |
-| … | *+5096 more — use [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/) to browse all* | | | | | |
+| Dec 24 | [AI Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000168821019) | Intuitive Surgical | Sunnyvale, CA | Internship | SimplifyJobs | Master's, PhD |
+| Dec 24 | [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Consumers Credit Union | Lake Forest, IL | Internship | SimplifyJobs | Bachelor's |
+| Dec 24 | [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) | CLO Virtual Fashion | United States | Internship | SimplifyJobs | Master's, PhD |
+| Dec 24 | [Electronic Systems Co-op](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383) | Cummins | Columbus, IN | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
+| Dec 24 | [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2) | Guardant Health | Palo Alto, CA | Internship | SimplifyJobs | Bachelor's, Master's, MBA |
+| Dec 24 | [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) | Guardant Health | Palo Alto, CA | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 24 | [Web Applications Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1) | Guardant Health | Palo Alto, CA | Internship | SimplifyJobs | - |
+| Dec 24 | [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) | Guardant Health | Palo Alto, CA | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 24 | [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1) | Guardant Health | Palo Alto, CA | Internship | SimplifyJobs | Master's, PhD |
+| Dec 24 | [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1) | Guardant Health | Palo Alto, CA | Internship | SimplifyJobs | Bachelor's, Master's |
+| Dec 24 | [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) | Guardant Health | Palo Alto, CA | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
+| Dec 24 | [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1) | Guardant Health | Palo Alto, CA | Internship | SimplifyJobs | Master's, PhD |
+| Dec 24 | [Software/Application Engineer Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) | Summit Credit Union | Cottage Grove, WI | Internship | SimplifyJobs | Bachelor's |
+| Dec 24 | [Research Associate Intern - 6G & AI Systems](https://gsma.wd3.myworkdayjobs.com/External_Careers/job/London/Research-Associate---6G---AI-Systems_R-03437) | GSMA | London, UK | Internship | SimplifyJobs | PhD |
+| Dec 24 | [Research Intern - Robotics and Control](https://apply.careers.microsoft.com/careers/job/1970393557158988) | Microsoft | Cambridge, UK | Internship | SimplifyJobs | PhD |
+| Dec 24 | [Summer Intern - Functional Genomics, Automation](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071) | Genentech | South SF | Internship | SimplifyJobs | PhD |
+| Dec 24 | [Applied Scientist Intern - CV & Sensor Fusion](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) | Evolve Technology | Waltham, MA | Internship | SimplifyJobs | Bachelor's, Master's, PhD |
+| Dec 24 | [Electrical Engineer](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620291) | SAIC | Middletown, RI | Software Engineering | SimplifyJobs | Bachelor's |
+| Dec 24 | [Data Engineer - Associate](https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors) | CHS | Inver Grove Heights, MN | Data/ML | SimplifyJobs | Bachelor's |
+| Dec 24 | [Software Developer - C#/.NET](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844) | Emerson Electric | Round Rock, TX | Software Engineering | SimplifyJobs | Bachelor's, Master's |
+| Dec 24 | [Entry-Level Data Analyst](https://unitedmailingservices.bamboohr.com/careers/48/) | United Mailing Services | Brookfield, WI | Data/ML | SimplifyJobs | Bachelor's |
+| Dec 24 | [Applied AI Engineer](https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56) | Lilac Solutions | Berkeley, CA | Data/ML | SimplifyJobs | Bachelor's |
+| Dec 24 | [Software Engineer Junior](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1) | General Dynamics Information Technology | Tampa, FL | Software Engineering | SimplifyJobs | Bachelor's |
+| Dec 24 | [Junior Data Scientist](https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016580) | Deluxe Media | London, UK, Germany, United Kingdom | Data/ML | SimplifyJobs | Bachelor's |
+| Dec 24 | [Software Engineer - Fraud Detection](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161) | Q2 | Cary, NC | Software Engineering | SimplifyJobs | Bachelor's |
+| Dec 24 | [Intern - Firmware Engineer - Spring 2027](https://jobright.ai/jobs/info/6b12f3c37a4d7d5d6e91ad47?utm_campaign=1079&utm_source=git) | Advanced Energy | Eden Prairie, MN, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Embedded Software Engineer Intern, Implant Embedded Systems](https://jobright.ai/jobs/info/6a3ebf1cce7cce40b3421996?utm_campaign=1079&utm_source=git) | Neuralink | Austin, Texas, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Firmware Engineer Intern, Robotics and Surgery Engineering](https://jobright.ai/jobs/info/6a3e325f78237a036d5e388a?utm_campaign=1079&utm_source=git) | Neuralink | South San Francisco, California, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Intern - AI Hardware and Memory Systems](https://jobright.ai/jobs/info/6b2c368cb9c5ea21ace0c251?utm_campaign=1079&utm_source=git) | Micron Technology | Folsom, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [SAP iXp intern - SAP iXp China - Application Engineer Intern - CX Commerce Cloud](https://jobright.ai/jobs/info/6b2d108ec470f06583e47a8b?utm_campaign=1079&utm_source=git) | SAP | Shanghai, VA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 24 | [Software Developer, Co-op](https://jobright.ai/jobs/info/6b2c2c2d7906d2159fe496af?utm_campaign=1079&utm_source=git) | Clio | Toronto, ON, Canada · Hybrid | Internship | jobright-ai | - |
+| Dec 24 | [Software Developer, Co-op](https://jobright.ai/jobs/info/6b2c3584b9c5ea21ace0c1d2?utm_campaign=1079&utm_source=git) | Clio | Toronto, ON, Canada · Hybrid | Internship | jobright-ai | - |
+| Dec 24 | [2027 Summer Quality Assurance Intern](https://jobright.ai/jobs/info/6b110c9354b2ba99e32ce115?utm_campaign=1079&utm_source=git) | WoodmenLife | Omaha, NE, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 24 | [Embedded Software Developer, Network/Payload Intern (Summer 2027)](https://jobright.ai/jobs/info/6af3ec1fe841cc0145ad64f6?utm_campaign=1079&utm_source=git) | Astranis Space Technologies | San Francisco, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Summer 2027 Internship - Digital Enablement](https://jobright.ai/jobs/info/6ac939e5fe8f33a85d502eeb?utm_campaign=1079&utm_source=git) | BWE | Cleveland, OH, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [FY27 Intern - Firmware Engineering Internship - Canada (16 months)](https://jobright.ai/jobs/info/6af21f8e62fb9f5fcd894b38?utm_campaign=1079&utm_source=git) | Qualcomm | Toronto, ON, Canada · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Software Engineering Intern - Vehicle Controls (May/June - December 2027)](https://jobright.ai/jobs/info/6b10baa63cc7346fb0b294ba?utm_campaign=1079&utm_source=git) | Rivian and Volkswagen Group Technologies | Irvine, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 24 | [Software Engineering Intern - Applications, Infotainment & Mobile (May/June - December 2027)](https://jobright.ai/jobs/info/6b10a0dc21c4a2a667e92fa1?utm_campaign=1079&utm_source=git) | Rivian and Volkswagen Group Technologies | Irvine, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 24 | [Software Development Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0745adfbcb892eea5e1e52?utm_campaign=1079&utm_source=git) | Total Quality Logistics | Cincinnati, OH, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Software Engineering Intern](https://jobright.ai/jobs/info/6b10a30921c4a2a667e93130?utm_campaign=1079&utm_source=git) | Podium | Lehi, UT, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Configuration Control/Data Management Co-op - Spring & Summer 2027](https://jobright.ai/jobs/info/6b2bfaf23e6a59afa76ca88b?utm_campaign=1079&utm_source=git) | CACI International Inc | Danbury, CT, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Web Applications Intern](https://jobright.ai/jobs/info/6b2ceb287dc005e5d7573d8f?utm_campaign=1079&utm_source=git) | Guardant Health | Palo Alto, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 24 | [Software Engineer Intern](https://jobright.ai/jobs/info/6b2ceb08c470f06583e475d3?utm_campaign=1079&utm_source=git) | Guardant Health | Palo Alto, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 24 | [Software Engineer Intern](https://jobright.ai/jobs/info/6b0f42d0e67c242f7794012f?utm_campaign=1079&utm_source=git) | Simons Foundation | New York, NY, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Software Engineering Intern - Connected Systems (May/June - December 2027)](https://jobright.ai/jobs/info/6b10b85154b2ba99e32cc5fe?utm_campaign=1079&utm_source=git) | Rivian and Volkswagen Group Technologies | Irvine, CA, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 24 | [AI Infrastructure Engineer Intern (Compute Efficiency & Scheduling) - 2027 Summer](https://jobright.ai/jobs/info/6b112b54277b2b5c22f4b07a?utm_campaign=1079&utm_source=git) | ByteDance | Seattle, WA, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [DevOps / Infrastructure Engineer](https://jobright.ai/jobs/info/6b2cec32c470f06583e475fb?utm_campaign=1079&utm_source=git) | TAIRC | Indiana, United States · Remote | Internship | jobright-ai | - |
+| Dec 24 | [Intern Software Developer - Montreal - 2027](https://jobright.ai/jobs/info/6a84602de459fa3baa85debf?utm_campaign=1079&utm_source=git) | Squarepoint | Montreal, QC, Canada · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Applications Development Intern](https://jobright.ai/jobs/info/6ab2d58d78c69ff506c40d1b?utm_campaign=1079&utm_source=git) | Southern Farm Bureau Life Insurance Company | Jackson, MS, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Intern - Software Engineer, IT Manufacturing Ops](https://jobright.ai/jobs/info/6b10142c0e58d1ef57a3f0ef?utm_campaign=1079&utm_source=git) | Hikma Pharmaceuticals | Columbus, OH, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Intern -Quality Assurance](https://jobright.ai/jobs/info/6b104db80e58d1ef57a41306?utm_campaign=1079&utm_source=git) | Hikma Pharmaceuticals | Columbus, OH, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Software Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6aee0ecfe0c9de7b05f8999e?utm_campaign=1079&utm_source=git) | TTM Technologies | Syracuse, NY, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Application Development Co-Op](https://jobright.ai/jobs/info/6b2478ebd32cd76f641e8e9c?utm_campaign=1079&utm_source=git) | Ameren | St. Louis, MO, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 24 | [Application Development Co-Op](https://jobright.ai/jobs/info/6b10685c311724ec505f93b4?utm_campaign=1079&utm_source=git) | Ameren | St. Louis, MO, United States · Hybrid | Internship | jobright-ai | - |
+| Dec 24 | [LINK 2027: Software Development Intensive Program](https://jobright.ai/jobs/info/6a84be2d2f4f0014cae2295a?utm_campaign=1079&utm_source=git) | Five Rings | New York, NY, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Software Engineer Intern, Java – Apps Team](https://jobright.ai/jobs/info/6b1ab5998a4d453428afc8b8?utm_campaign=1079&utm_source=git) | Forward | Santa Clara, CA, United States · On Site | Internship | jobright-ai | - |
+| Dec 24 | [Junior Core Engineer](https://jobright.ai/jobs/info/6b2d2a661ed0bb05350706ae?utm_campaign=Software%20Engineering&utm_source=1103) | ITV | London, England, United Kingdom · Hybrid | Software Engineering | jobright-ai | - |
+| Dec 24 | [Aerospace Software Engineer (Starfall)](https://jobright.ai/jobs/info/6af5fe3c323c531f31e2ea90?utm_campaign=Software%20Engineering&utm_source=1103) | SpaceX | Hawthorne, CA, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Software Engineer, Design Software (Starship)](https://jobright.ai/jobs/info/6afe0da7758942b6422b6e30?utm_campaign=Software%20Engineering&utm_source=1103) | SpaceX | Hawthorne, CA, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Software Engineer (Starship)](https://jobright.ai/jobs/info/6af4d7cb9144106c56a21f01?utm_campaign=Software%20Engineering&utm_source=1103) | SpaceX | Hawthorne, CA, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Forward Deployed Engineer - Federal, New Grad 2027](https://jobright.ai/jobs/info/6ad667ca3dc655658d8e5b09?utm_campaign=Software%20Engineering&utm_source=1103) | C3 AI | Tysons, VA, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Forward Deployed Engineer,  New Grad 2027](https://jobright.ai/jobs/info/6aa824353a9f0a4fe6f177f4?utm_campaign=Software%20Engineering&utm_source=1103) | C3 AI | Redwood City, CA, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Associate Software Engineer](https://jobright.ai/jobs/info/6b235e75d32cd76f641e2b71?utm_campaign=Software%20Engineering&utm_source=1103) | Litera | Denver, CO, United States · Hybrid | Software Engineering | jobright-ai | - |
+| Dec 24 | [Software & Embedded Engineering (Talent Pipeline) - Early Career Program, Advanced EV](https://jobright.ai/jobs/info/6b0db888621caf01dbd9dd11?utm_campaign=Software%20Engineering&utm_source=1103) | Ford Motor Company | Palo Alto, CA, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Software Developer Job Details / BWXT](https://jobright.ai/jobs/info/6b1087fc9889c8801051b34b?utm_campaign=Software%20Engineering&utm_source=1103) | BWXT | Erwin, TN, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Software Engineer (Test Automation)](https://jobright.ai/jobs/info/6b2c07e38933287d3733701a?utm_campaign=Software%20Engineering&utm_source=1103) | Lynx | United States · Remote | Software Engineering | jobright-ai | - |
+| Dec 24 | [Software Engineer (Early Career, Exceptional Talent)](https://jobright.ai/jobs/info/6a81da2f927c79391ad19899?utm_campaign=Software%20Engineering&utm_source=1103) | Boom Supersonic | Centennial, CO, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [#Embedded Firmware Engineer](https://jobright.ai/jobs/info/6b0fabf5a4a88ed18814df1a?utm_campaign=Software%20Engineering&utm_source=1103) | Qualcomm | Santa Clara, CA, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Associate Software Engineer, Incentives](https://jobright.ai/jobs/info/6b2bdc4b3e6a59afa76c99f3?utm_campaign=Software%20Engineering&utm_source=1103) | McKesson | Cork, County Cork, Ireland · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [GTM Engineer](https://jobright.ai/jobs/info/6b0f9e2aa4a88ed18814dd0d?utm_campaign=Software%20Engineering&utm_source=1103) | Just Appraised | Greater Seattle Metropolitan Area, United States · Remote | Software Engineering | jobright-ai | - |
+| Dec 24 | [Software Engineer, Real-Time Systems (Early Career)](https://jobright.ai/jobs/info/6ae9d2ed43826864b0fbac99?utm_campaign=Software%20Engineering&utm_source=1103) | Swarm Aero | San Francisco, CA, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Infrastructure Engineer](https://jobright.ai/jobs/info/6ad10313a4f99fef81941014?utm_campaign=Software%20Engineering&utm_source=1103) | Atto Trading | New York, NY, United States · On Site | DevOps/Infra | jobright-ai | - |
+| Dec 24 | [Software Engineer-Jr](https://jobright.ai/jobs/info/6b2cb117a09435ffa5773b5b?utm_campaign=Software%20Engineering&utm_source=1103) | General Dynamics Information Technology | Tampa, FL, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Software Engineer I](https://jobright.ai/jobs/info/6b0ef7c58da39f9dd1b94885?utm_campaign=Software%20Engineering&utm_source=1103) | Watts Water Technologies | Blauvelt, NY, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Associate Architect(s), GTCS](https://jobright.ai/jobs/info/6b10bccd277b2b5c22f4929e?utm_campaign=Software%20Engineering&utm_source=1103) | Manulife | Toronto, ON, Canada · Hybrid | Software Engineering | jobright-ai | - |
+| Dec 24 | [Software Engineer](https://jobright.ai/jobs/info/6a5e8be9270e3033b045eae8?utm_campaign=Software%20Engineering&utm_source=1103) | WD | Colorado Springs, CO, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Software Commissioning Engineer I](https://jobright.ai/jobs/info/6adf7755c5c64fa3d9cbbcaa?utm_campaign=Software%20Engineering&utm_source=1103) | TGW Logistics | Grand Rapids, MI, United States · On Site | Software Engineering | jobright-ai | - |
+| Dec 24 | [Project Analyst, All-Source Intelligence Investigations](https://jobright.ai/jobs/info/6b2c7f35b9c5ea21ace0db76?utm_campaign=Data%20Analysis&utm_source=1103) | Deloitte | El Segundo, CA, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 24 | [Check out this job at Deloitte, Project Analyst, Open Source Intelligence Investigations](https://jobright.ai/jobs/info/6b2c83f8c59bb841665fe205?utm_campaign=Data%20Analysis&utm_source=1103) | Deloitte | Atlanta, GA, United States · On Site | Data/ML | jobright-ai | - |
+| Dec 24 | [Project Analyst, Open Source Intelligence Investigations](https://jobright.ai/jobs/info/6b2c7f3cb9c5ea21ace0db79?utm_campaign=Data%20Analysis&utm_source=1103) | Deloitte | El Segundo, CA, United States · On Site | Data/ML | jobright-ai | - |
+| … | *+4921 more — use [Interactive Board](https://eshwarcvs.github.io/job-hunt-engine/) to browse all* | | | | | |
 
 </details>
 
@@ -196,9 +196,9 @@ Tracked source repositories (auto-updated each scrape). Inactive repos are archi
 
 **Active**
 
-- [New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) — last activity `2026-12-23`
-- [Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships) — last activity `2026-12-23`
-- [Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) — last activity `2026-12-23`
+- [New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) — last activity `2026-12-24`
+- [Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships) — last activity `2026-12-24`
+- [Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) — last activity `2026-12-24`
 
 <details>
 <summary>Archived (1)</summary>
@@ -211,10 +211,10 @@ Tracked source repositories (auto-updated each scrape). Inactive repos are archi
 
 **Active**
 
-- [2026-Data-Analysis-Internship](https://github.com/jobright-ai/2026-Data-Analysis-Internship) — last activity `2026-12-23`
-- [2026-Data-Analysis-New-Grad](https://github.com/jobright-ai/2026-Data-Analysis-New-Grad) — last activity `2026-12-23`
-- [2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) — last activity `2026-12-23`
-- [2026-Software-Engineer-New-Grad](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) — last activity `2026-12-23`
+- [2026-Data-Analysis-Internship](https://github.com/jobright-ai/2026-Data-Analysis-Internship) — last activity `2026-12-24`
+- [2026-Data-Analysis-New-Grad](https://github.com/jobright-ai/2026-Data-Analysis-New-Grad) — last activity `2026-12-24`
+- [2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) — last activity `2026-12-24`
+- [2026-Software-Engineer-New-Grad](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) — last activity `2026-12-24`
 - [Daily-H1B-Jobs-In-Tech](https://github.com/jobright-ai/Daily-H1B-Jobs-In-Tech) — last activity `2026-05-06`
 
 
